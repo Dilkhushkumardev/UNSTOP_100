@@ -1,4 +1,4 @@
-﻿<!-- markdownlint-disable MD013 MD033 MD041 -->
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,50:1c3d7a,100:0073e6&height=200&section=header&text=UNSTOP%20100&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=100%20Days%20of%20Code%20in%20Java&descAlignY=58&descSize=18" alt="UNSTOP 100 Banner" />
