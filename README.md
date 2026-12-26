@@ -46,9 +46,9 @@
 
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **01** | [**CHESSBOARD**](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `String` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(1)` | `O(1)` | [`001-chessboard.java`](./Day-01/001-chessboard/001-chessboard.java) | [`README.md`](./Day-01/001-chessboard/README.md) |
-| **02** | [**Exchanging Gifts**](https://unstop.com/code/challenge-assessment/250196?moduleId=372) | `Graph` `Hashing` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n + m)` | `O(n)` | [`002-exchanging-gifts.java`](./Day-01/002-exchanging-gifts/002-exchanging-gifts.java) | [`README.md`](./Day-01/002-exchanging-gifts/README.md) |
-| **03** | [**Distinct K**](https://unstop.com/code/challenge-assessment/250739?moduleId=372) | `Hash Map` `Strings` `Counting` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N * L)` | `O(N * L)` | [`003-distinct-k.java`](./Day-01/003-distinct-k/003-distinct-k.java) | [`README.md`](./Day-01/003-distinct-k/README.md) |
+| **01** | [**CHESSBOARD**](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(1)` | `O(1)` | [`Java`](./Day-01/001-chessboard/001-chessboard.java) | [`Notes`](./Day-01/001-chessboard/README.md) |
+| **02** | [**Exchanging Gifts**](https://unstop.com/code/challenge-assessment/250196?moduleId=372) | `Graph` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n+m)` | `O(n)` | [`Java`](./Day-01/002-exchanging-gifts/002-exchanging-gifts.java) | [`Notes`](./Day-01/002-exchanging-gifts/README.md) |
+| **03** | [**Distinct K**](https://unstop.com/code/challenge-assessment/250739?moduleId=372) | `Hashing` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N·L)` | `O(N·L)` | [`Java`](./Day-01/003-distinct-k/003-distinct-k.java) | [`Notes`](./Day-01/003-distinct-k/README.md) |
 
 </details>
 
