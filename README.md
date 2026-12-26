@@ -45,8 +45,8 @@
 
 | # | Day | Problem | Topic | Difficulty | Time | Space | Solution | Notes |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | **Day 01** | [CHESSBOARD](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(1)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./001-chessboard/001-chessboard.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./001-chessboard/README.md) |
-| **02** | **Day 01** | [Exchanging Gifts](https://unstop.com/code/challenge-assessment/250196?moduleId=372) | `Graph` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(n + m)` | `O(n)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./002-exchanging-gifts/002-exchanging-gifts.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./002-exchanging-gifts/README.md) |
+| **01** | **Day 01** | [CHESSBOARD](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(1)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./Day-01/001-chessboard/001-chessboard.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./Day-01/001-chessboard/README.md) |
+| **02** | **Day 01** | [Exchanging Gifts](https://unstop.com/code/challenge-assessment/250196?moduleId=372) | `Graph` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(n + m)` | `O(n)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./Day-01/002-exchanging-gifts/002-exchanging-gifts.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./Day-01/002-exchanging-gifts/README.md) |
 
 ---
 
@@ -68,17 +68,18 @@
 
 ## 🗂 Repository Structure
 
-Each problem is organized in its own folder with both the **Java solution** and a **dedicated `README.md`** containing the problem statement, examples, constraints, and expected complexities:
+Each day has its own folder, and each problem inside has both the **Java solution** and a **dedicated `README.md`** containing the problem statement, examples, constraints, and expected complexities:
 
 ```text
 UNSTOP_100/
 ├── README.md
-├── 001-chessboard/
-│   ├── 001-chessboard.java
-│   └── README.md
-└── 002-exchanging-gifts/
-    ├── 002-exchanging-gifts.java
-    └── README.md
+└── Day-01/
+    ├── 001-chessboard/
+    │   ├── 001-chessboard.java
+    │   └── README.md
+    └── 002-exchanging-gifts/
+        ├── 002-exchanging-gifts.java
+        └── README.md
 ```
 
 ---
