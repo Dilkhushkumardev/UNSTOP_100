@@ -72,23 +72,15 @@
 
 ## 🗂 Repository Structure
 
-```text
-UNSTOP_100/
-├── README.md
-├── assets/
-│   ├── banner.svg
-│   └── progress.svg
-└── Day-01/
-    ├── 001-chessboard/
-    │   ├── 001-chessboard.java
-    │   └── README.md
-    ├── 002-exchanging-gifts/
-    │   ├── 002-exchanging-gifts.java
-    │   └── README.md
-    └── 003-distinct-k/
-        ├── 003-distinct-k.java
-        └── README.md
-```
+<div align="center">
+  <img src="./assets/structure.svg" alt="UNSTOP 100 Repository Architecture" width="100%" />
+</div>
+
+<p align="center">
+  <a href="./Day-01"><img src="https://img.shields.io/badge/Browse-Day--01-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 01" /></a>
+  <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
+  <a href="./README.md"><img src="https://img.shields.io/badge/Root-README.md-94A3B8?style=flat-square&labelColor=0F172A" alt="Root README" /></a>
+</p>
 
 ---
 
@@ -109,16 +101,20 @@ javac -d out Day-01/001-chessboard/001-chessboard.java && java -cp out Main
 
 ---
 
+## 🌐 Explore More
+
 <div align="center">
+  <a href="https://github.com/Dilkhushkumardev"><img src="./assets/card-github.svg" width="31%" alt="GitHub Profile - Dilkhushkumardev" /></a>
+  &nbsp;
+  <a href="https://github.com/Dilkhushkumardev/GFG-160"><img src="./assets/card-gfg.svg" width="31%" alt="GFG-160 Java Solutions" /></a>
+  &nbsp;
+  <a href="https://github.com/Dilkhushkumardev/LEETCODE"><img src="./assets/card-leetcode.svg" width="31%" alt="LEETCODE Solutions" /></a>
+</div>
 
-<p><strong>Explore More DSA Archives</strong></p>
+<br />
 
-<a href="https://github.com/Dilkhushkumardev"><img src="https://img.shields.io/badge/GitHub-Dilkhushkumardev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/Dilkhushkumardev/GFG-160"><img src="https://img.shields.io/badge/GFG_160-Java_Solutions-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GFG 160" /></a>
-<a href="https://github.com/Dilkhushkumardev/LEETCODE"><img src="https://img.shields.io/badge/LeetCode-Solutions-0D9488?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-
-<br /><br />
-
-<sub>Built for daily consistency • Unstop 100-Day Coding Sprint</sub>
-
+<div align="center">
+  <a href="#readme">
+    <img src="./assets/footer.svg" alt="UNSTOP 100 Footer - Back to Top" width="100%" />
+  </a>
 </div>
