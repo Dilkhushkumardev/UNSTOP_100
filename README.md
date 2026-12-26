@@ -4,14 +4,14 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,50:1c3d7a,100:0073e6&height=200&section=header&text=UNSTOP%20100&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=100%20Days%20of%20Code%20in%20Java&descAlignY=58&descSize=18" alt="UNSTOP 100 Banner" />
 
 <a href="https://unstop.com/practice/100-days-of-code">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0073E6&center=true&vCenter=true&width=560&lines=100+Days+of+Code+%E2%80%A2+Unstop;Clean+%26+Optimal+Java+Solutions;Time+%26+Space+Complexity+Analyzed;1+%2F+100+Solved+%E2%80%A2+Consistency+is+Key!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0073E6&center=true&vCenter=true&width=560&lines=100+Days+of+Code+%E2%80%A2+Unstop;Clean+%26+Optimal+Java+Solutions;Time+%26+Space+Complexity+Analyzed;2+%2F+1311+Solved+%E2%80%A2+Consistency+is+Key!" alt="Typing SVG" />
 </a>
 
 <br />
 
 [![Unstop](https://img.shields.io/badge/Unstop-100%20Days%20of%20Code-0073E6?style=for-the-badge)](https://unstop.com/practice/100-days-of-code)
 ![Language](https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Solved](https://img.shields.io/badge/Solved-1%20%2F%20100-0A66C2?style=for-the-badge&logo=icloud&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-2%20%2F%201311-0A66C2?style=for-the-badge&logo=icloud&logoColor=white)
 ![Day](https://img.shields.io/badge/Current_Day-Day%2001-0D9488?style=for-the-badge)
 
 <br />
@@ -26,16 +26,16 @@
 
 <div align="center">
 
-![UNSTOP-100 Progress](https://progress-bar.xyz/1/?scale=100&title=Overall%20Progress&width=420&color=0073E6&suffix=%20%2F%20100)
+![UNSTOP-100 Progress](https://progress-bar.xyz/2/?scale=1311&title=Overall%20Progress&width=420&color=0073E6&suffix=%20%2F%201311)
 
 <br /><br />
 
 | Difficulty | Solved | Status |
 | :---: | :---: | :---: |
-| 🟢 **Easy** | **1** | ![Easy](https://img.shields.io/badge/Easy-1-2ea44f?style=flat-square) |
+| 🟢 **Easy** | **2** | ![Easy](https://img.shields.io/badge/Easy-2-2ea44f?style=flat-square) |
 | 🟠 **Medium** | **0** | ![Medium](https://img.shields.io/badge/Medium-0-0D9488?style=flat-square) |
 | 🔴 **Hard** | **0** | ![Hard](https://img.shields.io/badge/Hard-0-ef4444?style=flat-square) |
-| 🚀 **Total** | **1 / 100** | ![Completion](https://img.shields.io/badge/Completed-1.00%25-0A66C2?style=flat-square) |
+| 🚀 **Total** | **2 / 1311** | ![Completion](https://img.shields.io/badge/Completed-0.15%25-0A66C2?style=flat-square) |
 
 </div>
 
@@ -43,9 +43,10 @@
 
 ## 🧩 Solved Problems
 
-| Day | Problem | Topic | Difficulty | Time | Space | Solution | Notes |
-| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | [CHESSBOARD](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(1)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./001-chessboard/001-chessboard.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./001-chessboard/README.md) |
+| # | Day | Problem | Topic | Difficulty | Time | Space | Solution | Notes |
+| :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **01** | **Day 01** | [CHESSBOARD](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(1)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./001-chessboard/001-chessboard.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./001-chessboard/README.md) |
+| **02** | **Day 01** | [Exchanging Gifts](https://unstop.com/code/challenge-assessment/250196?moduleId=372) | `Graph` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(n + m)` | `O(n)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./002-exchanging-gifts/002-exchanging-gifts.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./002-exchanging-gifts/README.md) |
 
 ---
 
@@ -61,7 +62,7 @@
 | 06 | **Linked List, Stack & Queue** | 0 | ⚪ Upcoming |
 | 07 | **Trees, Heap & Tries** | 0 | ⚪ Upcoming |
 | 08 | **Recursion, Backtracking & DP** | 0 | ⚪ Upcoming |
-| 09 | **Greedy, Graph & Bit Manipulation** | 0 | ⚪ Upcoming |
+| 09 | **Greedy, Graph & Bit Manipulation** | 1 | 🟢 In Progress |
 
 ---
 
@@ -72,8 +73,11 @@ Each problem is organized in its own folder with both the **Java solution** and 
 ```text
 UNSTOP_100/
 ├── README.md
-└── 001-chessboard/
-    ├── 001-chessboard.java
+├── 001-chessboard/
+│   ├── 001-chessboard.java
+│   └── README.md
+└── 002-exchanging-gifts/
+    ├── 002-exchanging-gifts.java
     └── README.md
 ```
 
