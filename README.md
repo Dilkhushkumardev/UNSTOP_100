@@ -45,7 +45,7 @@
 
 | Day | Problem | Topic | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **01** | [Chessboard](https://unstop.com/code/practice/250904) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(1)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./001-chessboard/001-chessboard.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./001-chessboard/README.md) |
+| **01** | [CHESSBOARD](https://unstop.com/code/challenge-assessment/250904?moduleId=372) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-2ea44f?style=flat-square) | `O(1)` | `O(1)` | [![Java](https://img.shields.io/badge/Code-Java-007396?style=flat-square&logo=openjdk&logoColor=white)](./001-chessboard/001-chessboard.java) | [![Notes](https://img.shields.io/badge/Docs-README-181717?style=flat-square&logo=markdown&logoColor=white)](./001-chessboard/README.md) |
 
 ---
 
