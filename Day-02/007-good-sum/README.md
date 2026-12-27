@@ -1,12 +1,13 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <h2><a href="https://unstop.com/code/challenge-assessment/302515?moduleId=406">7. Good Sum</a></h2><h3>Medium</h3><hr><p>You are given an array <code>A</code> of size <code>N</code>.</p>
 
 <p>Process the array from left to right. Whenever you encounter a negative element <code>A[i] = X</code>:</p>
 
 <ul>
-	<li>Consider the elements immediately before <code>X</code> in the <strong>current modified array</strong>.</li>
-	<li>Remove the minimum number of consecutive elements (moving left from <code>X</code>) whose sum is greater than or equal to <code>|X|</code>.</li>
-	<li>If the sum of all elements before <code>X</code> is still less than <code>|X|</code>, remove all elements before <code>X</code>.</li>
-	<li>After the removals, replace <code>X</code> with its absolute value <code>|X|</code>.</li>
+  <li>Consider the elements immediately before <code>X</code> in the <strong>current modified array</strong>.</li>
+  <li>Remove the minimum number of consecutive elements (moving left from <code>X</code>) whose sum is greater than or equal to <code>|X|</code>.</li>
+  <li>If the sum of all elements before <code>X</code> is still less than <code>|X|</code>, remove all elements before <code>X</code>.</li>
+  <li>After the removals, replace <code>X</code> with its absolute value <code>|X|</code>.</li>
 </ul>
 
 <p>Continue processing the remaining elements using the updated array after each operation.</p>
@@ -16,9 +17,9 @@
 <p><strong>Note:</strong></p>
 
 <ul>
-	<li>Perform an operation only when the current element is negative.</li>
-	<li>For every negative element, use the latest modified version of the array.</li>
-	<li>The elements removed must be consecutive and immediately precede the negative element.</li>
+  <li>Perform an operation only when the current element is negative.</li>
+  <li>For every negative element, use the latest modified version of the array.</li>
+  <li>The elements removed must be consecutive and immediately precede the negative element.</li>
 </ul>
 
 <p>&nbsp;</p>
@@ -74,8 +75,8 @@ Final sum: 1 + 3 + 4 + 2 + 3 = 13
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>1 &le; N &le; 10<sup>5</sup></code></li>
-	<li><code>-10<sup>4</sup> &le; A[i] &le; 10<sup>4</sup></code> for all <code>(0 &le; i &lt; N)</code></li>
+  <li><code>1 &le; N &le; 10<sup>5</sup></code></li>
+  <li><code>-10<sup>4</sup> &le; A[i] &le; 10<sup>4</sup></code> for all <code>(0 &le; i &lt; N)</code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -86,6 +87,6 @@ Final sum: 1 + 3 + 4 + 2 + 3 = 13
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(N)</code></li>
-	<li><strong>Auxiliary Space:</strong> <code>O(N)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(N)</code></li>
+  <li><strong>Auxiliary Space:</strong> <code>O(N)</code></li>
 </ul>

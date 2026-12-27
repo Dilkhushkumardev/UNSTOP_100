@@ -22,8 +22,9 @@ class Main {
     }
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        String s = scanner.nextLine().trim();
-        System.out.println(determineColor(s));
+        try (Scanner scanner = new Scanner(System.in)) {
+            String s = scanner.nextLine().trim();
+            System.out.println(determineColor(s));
+        }
     }
 }

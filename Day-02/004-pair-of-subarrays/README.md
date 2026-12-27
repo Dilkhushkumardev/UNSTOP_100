@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <h2><a href="https://unstop.com/code/challenge-assessment/305915?moduleId=406">4. Pair of Subarrays</a></h2><h3>Easy</h3><hr><p>You are given an array <code>A</code> of size <code>N</code>.</p>
 
 <p>Your task is to <strong>count the number of unique pairs of non-overlapping subarrays</strong> such that both subarrays have the <strong>same sum</strong>.</p>
@@ -54,8 +55,8 @@ Therefore, the output is 1.
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>1 &le; <strong>N</strong> &le; 2000</code></li>
-	<li><code>-10^9 &le; <strong>A[i]</strong> &le; 10^9</code></li>
+  <li><code>1 &le; <strong>N</strong> &le; 2000</code></li>
+  <li><code>-10^9 &le; <strong>A[i]</strong> &le; 10^9</code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -65,6 +66,6 @@ Therefore, the output is 1.
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(N^2)</code></li>
-	<li><strong>Auxiliary Space:</strong> <code>O(N^2)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(N^2)</code></li>
+  <li><strong>Auxiliary Space:</strong> <code>O(N^2)</code></li>
 </ul>

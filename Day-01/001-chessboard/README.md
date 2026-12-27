@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <h2><a href="https://unstop.com/code/challenge-assessment/250904?moduleId=372">1. CHESSBOARD</a></h2><h3>Easy</h3><hr><p><img src="https://d8it4huxumps7.cloudfront.net/uploads/courseDetails/628db68ec030d_picture_1.png" alt="Standard Chessboard Representation" /></p>
 
 <p>Above is the standard representation of a chessboard.</p>
@@ -35,7 +36,7 @@
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>|s|=2</code></li>
+  <li><code>|s|=2</code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -46,6 +47,6 @@
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(1)</code></li>
-	<li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(1)</code></li>
+  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
 </ul>

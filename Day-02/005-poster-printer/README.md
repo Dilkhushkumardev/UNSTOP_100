@@ -1,8 +1,9 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <h2><a href="https://unstop.com/code/challenge-assessment/301659?moduleId=406">5. Poster Printer</a></h2><h3>Easy</h3><hr><p>A printing press in <strong>DiceCity</strong> uses a special machine to print colors on blank sheets of paper. The machine operates on pairs of neighboring sheets and can print in one of two color combinations:</p>
 
 <ul>
-	<li><code>"BR"</code>: Sets two neighboring sheets to blue (B) and red (R).</li>
-	<li><code>"RB"</code>: Sets two neighboring sheets to red (R) and blue (B).</li>
+  <li><code>"BR"</code>: Sets two neighboring sheets to blue (B) and red (R).</li>
+  <li><code>"RB"</code>: Sets two neighboring sheets to red (R) and blue (B).</li>
 </ul>
 
 <p>Each operation overwrites the colors of the chosen adjacent pair, regardless of their current colors.</p>
@@ -65,8 +66,8 @@ Print "RB" on sheets 2 and 3 &rarr; Result: BRB
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>1 &le; T &le; 10<sup>4</sup></code></li>
-	<li><code>1 &le; N &le; 10<sup>5</sup></code></li>
+  <li><code>1 &le; T &le; 10<sup>4</sup></code></li>
+  <li><code>1 &le; N &le; 10<sup>5</sup></code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -76,6 +77,6 @@ Print "RB" on sheets 2 and 3 &rarr; Result: BRB
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(N)</code></li>
-	<li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(N)</code></li>
+  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
 </ul>

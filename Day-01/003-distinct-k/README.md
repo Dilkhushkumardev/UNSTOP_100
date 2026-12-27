@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <h2><a href="https://unstop.com/code/challenge-assessment/250739?moduleId=372">3. Distinct K</a></h2><h3>Easy</h3><hr><p>You wish to help Ashish, who possesses a collection of <code>N</code> strings, some of which may be duplicated, and has been assigned the task of finding the <code>k<sup>th</sup></code> unique string.</p>
 
 <p>If the number of unique strings is less than <code>k</code>, he needs to display <code>-1</code>. Considering you are Ashish's best friend can you assist him with this challenge?</p>
@@ -51,8 +52,8 @@ Now, as we can see the value of k=1 therefore, the string returned is the 1st un
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>1 &le; N &le; 10<sup>3</sup></code></li>
-	<li><code>1 &le; String.length() &le; 10<sup>3</sup></code></li>
+  <li><code>1 &le; N &le; 10<sup>3</sup></code></li>
+  <li><code>1 &le; String.length() &le; 10<sup>3</sup></code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -63,6 +64,6 @@ Now, as we can see the value of k=1 therefore, the string returned is the 1st un
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(N * L)</code> (where <code>L</code> is the average string length)</li>
-	<li><strong>Auxiliary Space:</strong> <code>O(N * L)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(N * L)</code> (where <code>L</code> is the average string length)</li>
+  <li><strong>Auxiliary Space:</strong> <code>O(N * L)</code></li>
 </ul>

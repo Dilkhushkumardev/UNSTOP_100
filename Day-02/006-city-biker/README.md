@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
 <h2><a href="https://unstop.com/code/challenge-assessment/250431?moduleId=406">6. City Biker</a></h2><h3>Easy</h3><hr><p>Once upon a time, a city biker embarked on an exciting road trip. This journey was laid out across a sequence of <code>n+1</code> points, each with varying altitudes. The biker's adventure commenced at point 0, where the altitude was a humble 0 meters above sea level.</p>
 
 <p>During his expedition, he encountered different terrains. For every segment between points <code>i</code> and <code>i+1</code>, where <code>0 &le; i &lt; n</code>, the biker faced varying challenges in altitude. Each segment was represented by an integer array called <code>gain</code> of length <code>n</code>, where <code>gain[i]</code> denoted the net gain in altitude between points <code>i</code> and <code>i+1</code>.</p>
@@ -8,8 +9,8 @@
 <p><strong>Input Format:</strong></p>
 
 <ul>
-	<li>The first line of the input contains an integer <code>n</code> - the number of elements.</li>
-	<li>The next line contains <code>n</code> space-separated integers.</li>
+  <li>The first line of the input contains an integer <code>n</code> - the number of elements.</li>
+  <li>The next line contains <code>n</code> space-separated integers.</li>
 </ul>
 
 <p>&nbsp;</p>
@@ -68,9 +69,9 @@ The biker's highest altitude was 10 meters, achieved at the end of his journey.
 <p><strong>Constraints:</strong></p>
 
 <ul>
-	<li><code>n == gain.length</code></li>
-	<li><code>1 &le; n &le; 100</code></li>
-	<li><code>-100 &le; gain[i] &le; 100</code></li>
+  <li><code>n == gain.length</code></li>
+  <li><code>1 &le; n &le; 100</code></li>
+  <li><code>-100 &le; gain[i] &le; 100</code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -81,6 +82,6 @@ The biker's highest altitude was 10 meters, achieved at the end of his journey.
 <p><strong>Expected Complexities:</strong></p>
 
 <ul>
-	<li><strong>Time Complexity:</strong> <code>O(n)</code></li>
-	<li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
+  <li><strong>Time Complexity:</strong> <code>O(n)</code></li>
+  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
 </ul>
