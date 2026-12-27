@@ -10,8 +10,8 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-3_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 3 of 1311" />
-  <img src="https://img.shields.io/badge/Streak-Day_01-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 01" />
+  <img src="https://img.shields.io/badge/Solved-4_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 4 of 1311" />
+  <img src="https://img.shields.io/badge/Streak-Day_02-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 02" />
 </p>
 
 <p>
@@ -39,7 +39,7 @@
 
 ## 🧩 Day-Wise Solutions
 
-<details open>
+<details>
 <summary><strong>📅 Day 01 — Strings, Graph &amp; Hashing</strong> &nbsp;·&nbsp; <code>3 / 3 Solved</code> &nbsp;·&nbsp; <code>100% Day Complete</code></summary>
 
 <br />
@@ -52,6 +52,17 @@
 
 </details>
 
+<details open>
+<summary><strong>📅 Day 02 — Brute Force, Strings &amp; Arrays</strong> &nbsp;·&nbsp; <code>1 / 4 Solved</code> &nbsp;·&nbsp; <code>25% Day Complete</code></summary>
+
+<br />
+
+| # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **04** | [**Pair of Subarrays**](https://unstop.com/code/challenge-assessment/305915?moduleId=406) | `Hashing` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N²)` | `O(N²)` | [`Java`](./Day-02/004-pair-of-subarrays/004-pair-of-subarrays.java) | [`Notes`](./Day-02/004-pair-of-subarrays/README.md) |
+
+</details>
+
 ---
 
 ## 🧭 Topic Coverage
@@ -61,7 +72,7 @@
 | `01` | **Arrays** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `02` | **Strings** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
-| `04` | **Matrix & Hashing** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `04` | **Matrix & Hashing** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `05` | **Two Pointers & Prefix Sum** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `06` | **Linked List, Stack & Queue** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `07` | **Trees, Heap & Tries** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
@@ -78,6 +89,7 @@
 
 <p align="center">
   <a href="./Day-01"><img src="https://img.shields.io/badge/Browse-Day--01-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 01" /></a>
+  <a href="./Day-02"><img src="https://img.shields.io/badge/Browse-Day--02-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 02" /></a>
   <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
   <a href="./README.md"><img src="https://img.shields.io/badge/Root-README.md-94A3B8?style=flat-square&labelColor=0F172A" alt="Root README" /></a>
 </p>
