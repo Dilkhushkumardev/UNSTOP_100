@@ -73,7 +73,7 @@
 
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **08** | [**Basketball Game**](https://unstop.com/code/challenge-assessment/250404?moduleId=407) | `Stack` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-03/008-basketball-game/008-basketball-game.java) | [`Notes`](./Day-03/008-basketball-game/README.md) |
+| **08** | [**Basketball Game**](https://unstop.com/code/challenge-assessment/250404?moduleId=407) | `Stack` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-03/008-basketball-game.java) | [`Notes`](./Day-03/008-basketball-game.md) |
 
 </details>
 
