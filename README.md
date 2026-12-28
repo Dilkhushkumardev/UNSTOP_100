@@ -73,9 +73,9 @@
 
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **08** | [**Basketball Game**](https://unstop.com/code/challenge-assessment/250404?moduleId=407) | `Stack` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-03/008-basketball-game.java) | [`Notes`](./Day-03/008-basketball-game.md) |
-| **09** | [**Push the Zeroes**](https://unstop.com/code/challenge-assessment/250721?moduleId=407) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./Day-03/009-push-the-zeroes.java) | [`Notes`](./Day-03/009-push-the-zeroes.md) |
-| **10** | [**Consistent Car Models**](https://unstop.com/code/challenge-assessment/250500?moduleId=407) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n·L)` | `O(1)` | [`Java`](./Day-03/010-consistent-car-models.java) | [`Notes`](./Day-03/010-consistent-car-models.md) |
+| **08** | [**Basketball Game**](https://unstop.com/code/challenge-assessment/250404?moduleId=407) | `Stack` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-03/008-basketball-game/008-basketball-game.java) | [`Notes`](./Day-03/008-basketball-game/README.md) |
+| **09** | [**Push the Zeroes**](https://unstop.com/code/challenge-assessment/250721?moduleId=407) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./Day-03/009-push-the-zeroes/009-push-the-zeroes.java) | [`Notes`](./Day-03/009-push-the-zeroes/README.md) |
+| **10** | [**Consistent Car Models**](https://unstop.com/code/challenge-assessment/250500?moduleId=407) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n·L)` | `O(1)` | [`Java`](./Day-03/010-consistent-car-models/010-consistent-car-models.java) | [`Notes`](./Day-03/010-consistent-car-models/README.md) |
 
 </details>
 
