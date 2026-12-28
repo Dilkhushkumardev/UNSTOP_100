@@ -10,7 +10,7 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-10_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 10 of 1311" />
+  <img src="https://img.shields.io/badge/Solved-11_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 11 of 1311" />
   <img src="https://img.shields.io/badge/Streak-Day_03-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 03" />
 </p>
 
@@ -67,7 +67,7 @@
 </details>
 
 <details open>
-<summary><strong>📅 Day 03 — Stack, Array &amp; Strings</strong> &nbsp;·&nbsp; <code>3 / 4 Solved</code> &nbsp;·&nbsp; <code>75% Day Complete</code></summary>
+<summary><strong>📅 Day 03 — Stack, Array &amp; Strings</strong> &nbsp;·&nbsp; <code>4 / 4 Solved</code> &nbsp;·&nbsp; <code>100% Day Complete</code></summary>
 
 <br />
 
@@ -76,6 +76,7 @@
 | **08** | [**Basketball Game**](https://unstop.com/code/challenge-assessment/250404?moduleId=407) | `Stack` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-03/008-basketball-game/008-basketball-game.java) | [`Notes`](./Day-03/008-basketball-game/README.md) |
 | **09** | [**Push the Zeroes**](https://unstop.com/code/challenge-assessment/250721?moduleId=407) | `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./Day-03/009-push-the-zeroes/009-push-the-zeroes.java) | [`Notes`](./Day-03/009-push-the-zeroes/README.md) |
 | **10** | [**Consistent Car Models**](https://unstop.com/code/challenge-assessment/250500?moduleId=407) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n·L)` | `O(1)` | [`Java`](./Day-03/010-consistent-car-models/010-consistent-car-models.java) | [`Notes`](./Day-03/010-consistent-car-models/README.md) |
+| **11** | [**Sum of Different Bits**](https://unstop.com/code/challenge-assessment/250546?moduleId=407) | `Prefix Sum` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n+m)` | `O(m)` | [`Java`](./Day-03/011-sum-of-different-bits/011-sum-of-different-bits.java) | [`Notes`](./Day-03/011-sum-of-different-bits/README.md) |
 
 </details>
 
@@ -89,7 +90,7 @@
 | `02` | **Strings** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `04` | **Matrix & Hashing** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
-| `05` | **Two Pointers & Prefix Sum** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `05` | **Two Pointers & Prefix Sum** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `06` | **Linked List, Stack & Queue** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `07` | **Trees, Heap & Tries** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `08` | **Recursion, Backtracking & DP** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
