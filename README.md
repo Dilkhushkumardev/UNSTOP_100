@@ -10,8 +10,8 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-7_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 7 of 1311" />
-  <img src="https://img.shields.io/badge/Streak-Day_02-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 02" />
+  <img src="https://img.shields.io/badge/Solved-8_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 8 of 1311" />
+  <img src="https://img.shields.io/badge/Streak-Day_03-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 03" />
 </p>
 
 <p>
@@ -52,7 +52,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><strong>📅 Day 02 — Brute Force, Strings &amp; Arrays</strong> &nbsp;·&nbsp; <code>4 / 4 Solved</code> &nbsp;·&nbsp; <code>100% Day Complete</code></summary>
 
 <br />
@@ -63,6 +63,17 @@
 | **05** | [**Poster Printer**](https://unstop.com/code/challenge-assessment/301659?moduleId=406) | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(1)` | [`Java`](./Day-02/005-poster-printer/005-poster-printer.java) | [`Notes`](./Day-02/005-poster-printer/README.md) |
 | **06** | [**City Biker**](https://unstop.com/code/challenge-assessment/250431?moduleId=406) | `Prefix Sum` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(1)` | [`Java`](./Day-02/006-city-biker/006-city-biker.java) | [`Notes`](./Day-02/006-city-biker/README.md) |
 | **07** | [**Good Sum**](https://unstop.com/code/challenge-assessment/302515?moduleId=406) | `Stack` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./Day-02/007-good-sum/007-good-sum.java) | [`Notes`](./Day-02/007-good-sum/README.md) |
+
+</details>
+
+<details open>
+<summary><strong>📅 Day 03 — Stack, Array &amp; Strings</strong> &nbsp;·&nbsp; <code>1 / 4 Solved</code> &nbsp;·&nbsp; <code>25% Day Complete</code></summary>
+
+<br />
+
+| # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **08** | [**Basketball Game**](https://unstop.com/code/challenge-assessment/250404?moduleId=407) | `Stack` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-03/008-basketball-game/008-basketball-game.java) | [`Notes`](./Day-03/008-basketball-game/README.md) |
 
 </details>
 
@@ -77,7 +88,7 @@
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `04` | **Matrix & Hashing** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `05` | **Two Pointers & Prefix Sum** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
-| `06` | **Linked List, Stack & Queue** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `06` | **Linked List, Stack & Queue** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `07` | **Trees, Heap & Tries** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `08` | **Recursion, Backtracking & DP** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `09` | **Greedy, Graph & Bit Manipulation** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
@@ -93,6 +104,7 @@
 <p align="center">
   <a href="./Day-01"><img src="https://img.shields.io/badge/Browse-Day--01-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 01" /></a>
   <a href="./Day-02"><img src="https://img.shields.io/badge/Browse-Day--02-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 02" /></a>
+  <a href="./Day-03"><img src="https://img.shields.io/badge/Browse-Day--03-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 03" /></a>
   <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
   <a href="./README.md"><img src="https://img.shields.io/badge/Root-README.md-94A3B8?style=flat-square&labelColor=0F172A" alt="Root README" /></a>
 </p>
