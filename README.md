@@ -10,7 +10,7 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-14_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 14 of 1311" />
+  <img src="https://img.shields.io/badge/Solved-15_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 15 of 1311" />
   <img src="https://img.shields.io/badge/Streak-Day_04-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 04" />
 </p>
 
@@ -81,7 +81,7 @@
 </details>
 
 <details open>
-<summary><strong>📅 Day 04 — Graph, Tree &amp; Mathematics</strong> &nbsp;·&nbsp; <code>3 / 4 Solved</code> &nbsp;·&nbsp; <code>75% In Progress</code></summary>
+<summary><strong>📅 Day 04 — Graph, Tree &amp; Mathematics</strong> &nbsp;·&nbsp; <code>4 / 4 Solved</code> &nbsp;·&nbsp; <code>100% Day Complete</code></summary>
 
 <br />
 
@@ -90,6 +90,7 @@
 | **12** | [**Find a way**](https://unstop.com/code/challenge-assessment/250159?moduleId=408) | `Binary Tree` `DFS` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-04/012-find-a-way/012-find-a-way.java) | [`Notes`](./Day-04/012-find-a-way/README.md) |
 | **13** | [**Reverse from Last Occurrence**](https://unstop.com/code/challenge-assessment/250903?moduleId=408) | `Strings` `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-04/013-reverse-from-last-occurrence/013-reverse-from-last-occurrence.java) | [`Notes`](./Day-04/013-reverse-from-last-occurrence/README.md) |
 | **14** | [**Sum of Node’s value of a given range**](https://unstop.com/code/challenge-assessment/250874?moduleId=408) | `Tree` `BST` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `O(n)` | `O(n)` | [`Java`](./Day-04/014-sum-of-nodes-value-of-a-given-range/014-sum-of-nodes-value-of-a-given-range.java) | [`Notes`](./Day-04/014-sum-of-nodes-value-of-a-given-range/README.md) |
+| **15** | [**Triangle Game**](https://unstop.com/code/challenge-assessment/250178?moduleId=408) | `Mathematics` `Combinatorics` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./Day-04/015-triangle-game/015-triangle-game.java) | [`Notes`](./Day-04/015-triangle-game/README.md) |
 
 </details>
 
@@ -106,7 +107,7 @@
 | `05` | **Two Pointers & Prefix Sum** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `06` | **Linked List, Stack & Queue** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `07` | **Trees, Heap & Tries** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
-| `08` | **Recursion, Backtracking & DP** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
+| `08` | **Recursion, Backtracking & DP** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `09` | **Greedy, Graph & Bit Manipulation** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 
 ---
@@ -121,7 +122,7 @@
   <a href="./Day-01"><img src="https://img.shields.io/badge/Browse-Day--01-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 01" /></a>
   <a href="./Day-02"><img src="https://img.shields.io/badge/Browse-Day--02-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 02" /></a>
   <a href="./Day-03"><img src="https://img.shields.io/badge/Browse-Day--03-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 03" /></a>
-  <a href="./Day-04"><img src="https://img.shields.io/badge/Browse-Day--04-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse Day 04" /></a>
+  <a href="./Day-04"><img src="https://img.shields.io/badge/Browse-Day--04-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 04" /></a>
   <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
   <a href="./README.md"><img src="https://img.shields.io/badge/Root-README.md-94A3B8?style=flat-square&labelColor=0F172A" alt="Root README" /></a>
 </p>
