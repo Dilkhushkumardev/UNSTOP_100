@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary><strong>05. Poster Printer</strong> — Split on `'W'` and verify both `'R'` &amp; `'B'` exist</summary>
+<summary><strong>05. Poster Printer</strong> — Split on <code>'W'</code> and verify both <code>'R'</code> &amp; <code>'B'</code> exist</summary>
 
 - Every non-`'W'` contiguous segment must contain at least one `'R'` and one `'B'` (since stamps are `"RB"` and `"BR"`).
 - Any segment with only `'R'`s or only `'B'`s makes the target impossible.

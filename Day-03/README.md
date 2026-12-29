@@ -53,7 +53,7 @@
 </details>
 
 <details>
-<summary><strong>10. Consistent Car Models</strong> — `boolean[256]` allowed-character filter</summary>
+<summary><strong>10. Consistent Car Models</strong> — <code>boolean[256]</code> allowed-character filter</summary>
 
 - Mark every character in `components` in a fixed `boolean[256]` lookup array.
 - Count models whose every character has `allowed[ch] == true`.
