@@ -1,86 +1,116 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/250404?moduleId=407">8. Basketball Game</a></h2><h3>Easy</h3><hr><p>In a peculiar basketball game, where World Cup is happening, Aniket is tasked with keeping the scores of the match. The game unfolds in rounds, and with each rounds there is a system like the matches played previously will be highlighted in future scores too i.e where the scores of previous rounds can influence those in the future.</p>
+# 08. Basketball Game
 
-<p>Aniket starts each game with an null record.</p>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 03 • Problem 01
 
-<p>He is provided with a list of operations, represented by strings, denoted as 'ops'.</p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_03-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 03 Dashboard" /></a>
+  <a href="./008-basketball-game.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/250404?moduleId=407"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>Each operation, 'ops[i]', can be one of the following:</p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [Basketball Game](https://unstop.com/code/challenge-assessment/250404?moduleId=407) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `Array`, `Stack` |
+| **Companies** | Facebook, Amazon, Microsoft, Qualcomm, Walmart |
+| **Complexity** | Time: `O(n)` • Space: `O(n)` |
+| **Solution File** | [`008-basketball-game.java`](./008-basketball-game.java) |
 
-<ul>
-  <li>An integer 'x', indicating the recording of a new score 'x'.</li>
-  <li>A '+', which means recording a score that is the sum of the previous two scores (it is ensured that there are always at least two previous scores available).</li>
-  <li>A 'D', signifying recording a score that is double the previous score (it is ensured that there is always a previous score available).</li>
-  <li>A 'C', indicating the invalidation of the previous score, removing it from the record (it is ensured that there is always a previous score to remove).</li>
-</ul>
+---
 
-<p>Aniket's task is to process these operations and calculate the sum of all the scores and keep record of it for the final judgement.</p>
+## 🧩 Problem Summary
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+Starting with an empty score record, process `n` string operations (`ops[i]`) sequentially:
 
-<p>The first line contains a single integer n representing number of operations.</p>
-<p>From the Second line take input a vector of a string(the operations to perform) of size n.</p>
+- **Integer `x`:** Record a new round score `x`.
+- **`+`:** Record a new score equal to the sum of the previous two valid scores.
+- **`D`:** Record a new score equal to double the previous valid score.
+- **`C`:** Invalidate and remove the previous valid score from the record.
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+Return the sum of all remaining scores after processing every operation.
 
-<p>Print&nbsp; the sum of all the scores remaining in the record after processing all operations</p>
+### Input & Output Format
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+- **Input:** First line contains integer `n`; second line contains `n` space-separated operation strings.
+- **Output:** Print the sum of all scores remaining in the record.
 
-<pre>
-<strong>Input:</strong>
-8
-1 2 + C D 8 D +
-<strong>Output:</strong> 55
-<strong>Explanation:</strong>
-- Aniket records 1: [1]
-- Aniket records 2: [1, 2]
-- Aniket records the sum of the last two scores (1 + 2): [1, 2, 3]
-- Aniket invalidates the previous score: [1, 2]
-- Aniket records double the previous score (2 * 2): [1, 2, 4]
-- Aniket records 8: [1, 2, 4, 8]
-- Aniket records double the previous score (8 * 2): [1, 2, 4, 8, 16]
-- Aniket records the sum of the last two scores (8 + 16): [1, 2, 4, 8, 16, 24]
-Total score: 1 + 2 + 4 + 8 + 16 + 24 = 55
-</pre>
+### Examples
 
-<pre>
-<strong>Input:</strong>
-7
-3 4 + D C D +
-<strong>Output:</strong> 49
-<strong>Explanation:</strong>
-- Aniket records 3: [3]
-- Aniket records 4: [3, 4]
-- Aniket records the sum of the last two scores (3 + 4): [3, 4, 7]
-- Aniket records double the previous score (7 * 2): [3, 4, 7, 14]
-- Aniket invalidates the previous score: [3, 4, 7]
-- Aniket records double the previous score (7 * 2): [3, 4, 7, 14]
-- Aniket records the sum of the last two scores (7 + 14): [3, 4, 7, 14, 21]
-Total score: 3 + 4 + 7 + 14 + 21 = 49
-</pre>
+- **Input:** `8` / `1 2 + C D 8 D +` → **Output:** `55` *(Record trace: `[1]` → `[1, 2]` → `[1, 2, 3]` → `[1, 2]` → `[1, 2, 4]` → `[1, 2, 4, 8]` → `[1, 2, 4, 8, 16]` → `[1, 2, 4, 8, 16, 24]`)*
+- **Input:** `7` / `3 4 + D C D +` → **Output:** `49` *(Record trace: `[3]` → `[3, 4]` → `[3, 4, 7]` → `[3, 4, 7, 14]` → `[3, 4, 7]` → `[3, 4, 7, 14]` → `[3, 4, 7, 14, 21]`)*
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+### Constraints
 
-<ul>
-  <li><code>1 &le; ops.length &le; 10^3</code></li>
-  <li><code>ops[i]</code> is <code>"C"</code>, <code>"D"</code>, <code>"+"</code>, or a string representing an integer in the range <code>[-3 * 10^4, 3 * 10^4]</code>.</li>
-  <li>For operation <code>"+"</code>, there will always be at least two previous scores on the record.</li>
-  <li>For operations <code>"C"</code> and <code>"D"</code>, there will always be at least one previous score on the record.</li>
-</ul>
+- $1 \le \text{ops.length} \le 10^3$
+- `ops[i]` is `"C"`, `"D"`, `"+"`, or an integer string in $[-3 \times 10^4, 3 \times 10^4]$
+- `"+"` always has at least two prior valid scores; `"C"` and `"D"` always have at least one
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>Array</code>, <code>Stack</code></p>
-<p><strong>Companies:</strong> Facebook, Amazon, Microsoft, Qualcomm, Walmart</p>
+---
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+## 💡 Intuition & Approach
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(n)</code></li>
-  <li><strong>Auxiliary Space:</strong> <code>O(n)</code></li>
-</ul>
+1. Use an `ArrayList<Integer>` (`record`) as a stack supporting constant-time access to both the last element (`size - 1`) and second-to-last element (`size - 2`).
+2. Iterate over the `n` operations:
+   - `"C"` removes the tail element.
+   - `"D"` appends `2 * record.get(size - 1)`.
+   - `"+"` appends `record.get(size - 1) + record.get(size - 2)`.
+   - Any numeric token parses cleanly with `Integer.parseInt(op)` and appends to `record`.
+3. Sum all remaining elements in `record` and print `totalSum`.
+
+---
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** `O(n)` — Each operation performs `O(1)` amortized work on `record`, followed by a linear pass to total remaining scores.
+- **Auxiliary Space:** `O(n)` — At most `n` scores are stored simultaneously in `record`.
+
+---
+
+## 💻 Java Solution
+
+```java
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        try (Scanner sc = new Scanner(System.in)) {
+            if (!sc.hasNextInt()) return;
+            int n = sc.nextInt();
+
+            List<Integer> record = new ArrayList<>();
+
+            for (int i = 0; i < n; i++) {
+                String op = sc.next();
+
+                if (op.equals("C")) {
+                    // Invalidate/remove the previous score
+                    record.remove(record.size() - 1);
+                } else if (op.equals("D")) {
+                    // Double the previous score
+                    int prev = record.get(record.size() - 1);
+                    record.add(prev * 2);
+                } else if (op.equals("+")) {
+                    // Sum of the previous two scores
+                    int last = record.get(record.size() - 1);
+                    int secondLast = record.get(record.size() - 2);
+                    record.add(last + secondLast);
+                } else {
+                    // Record a new integer score
+                    record.add(Integer.parseInt(op));
+                }
+            }
+
+            // Calculate the sum of all remaining scores
+            int totalSum = 0;
+            for (int score : record) {
+                totalSum += score;
+            }
+
+            System.out.println(totalSum);
+        }
+    }
+}
+```

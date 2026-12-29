@@ -44,7 +44,7 @@
   <rect x="40" y="158" width="392" height="36" rx="8" fill="#0B2239" stroke="#2563EB" stroke-width="1.2" />
   <path d="M55 170 h5 l2 2 h7 a1.5 1.5 0 0 1 1.5 1.5 v6.5 a1.5 1.5 0 0 1 -1.5 1.5 h-14 a1.5 1.5 0 0 1 -1.5 -1.5 v-8.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="#4ADE80" />
   <text x="78" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ADE80">Day-01/ .. Day-100/</text>
-  <text x="250" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#BAE6FD">Daily problem sets</text>
+  <text x="250" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#BAE6FD">Dashboards &amp; problem sets</text>
 
   <!-- Connector Arrow -->
   <line x1="454" y1="114" x2="496" y2="114" stroke="url(#arrowGrad)" stroke-width="2.2" stroke-dasharray="4 3" />

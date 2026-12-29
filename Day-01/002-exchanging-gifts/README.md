@@ -1,57 +1,97 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/250196?moduleId=372">2. Exchanging Gifts</a></h2><h3>Easy</h3><hr><p>The royal family exchanges gifts at Christmas, where the youngest member receives gifts from everyone but doesn't give any gifts. Given the data for all the exchanged gifts among the family members, you need to identify the youngest member, who is the one receiving gifts from everyone but not giving any.</p>
+# 02. Exchanging Gifts
 
-<p><strong>Note:</strong> A family member does not give more than one gift to the same member.</p>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 01 • Problem 02
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_01-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 01 Dashboard" /></a>
+  <a href="./002-exchanging-gifts.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/250196?moduleId=372"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>The first line of the input contains two integers <code>n</code> and <code>m</code> denoting the number of family members and the number of gifts that were exchanged.</p>
-<p>The next <code>m</code> lines contain two integers each. In the <code>i<sup>th</sup></code> line, two integers <code>a<sub>i</sub></code>, <code>b<sub>i</sub></code> represent that a gift was given by <code>a<sub>i</sub></code> to <code>b<sub>i</sub></code>.</p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [Exchanging Gifts](https://unstop.com/code/challenge-assessment/250196?moduleId=372) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `Hash Table`, `Graph`, `Hashing`, `Array` |
+| **Companies** | Amazon, jp morgan |
+| **Complexity** | Time: `O(n + m)` • Space: `O(n)` |
+| **Solution File** | [`002-exchanging-gifts.java`](./002-exchanging-gifts.java) |
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+---
 
-<p>Print a single integer, the number that represents the youngest member of the family.</p>
-<p>If no such member is found, print “-1” instead.</p>
+## 🧩 Problem Summary
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+The royal family exchanges gifts at Christmas, where the youngest member receives gifts from everyone else but doesn't give any gifts. Given the data for all exchanged gifts among `n` family members, identify the youngest member—or print `-1` if no such member exists.
 
-<pre>
-<strong>Input:</strong>
-2 1
-1 2
-<strong>Output:</strong> 2
-<strong>Explanation:</strong> Family member 1 gave a gift to family member 2. Now, we can see that 2 did not give any gift to anyone but received a gift from all other members (member 1). Hence, 2 is the youngest member.
-</pre>
+> A family member does not give more than one gift to the same member.
 
-<pre>
-<strong>Input:</strong>
-3 2
-1 3
-2 3
-<strong>Output:</strong> 3
-<strong>Explanation:</strong> We can see that 3 received gifts from 1 and 2 but did not give any gifts to anyone. Therefore, 3 must be the youngest member.
-</pre>
+### Input & Output Format
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+- **Input:** First line has `n` and `m` (members and gift pairs). Next `m` lines each have `a_i b_i` (`a_i` gave a gift to `b_i`).
+- **Output:** Print the youngest member's number, or `-1`.
 
-<ul>
-  <li><code>1 &le; n &le; 10<sup>4</sup></code></li>
-  <li><code>0 &le; m &le; 10<sup>5</sup></code></li>
-  <li><code>1 &le; a<sub>i</sub>, b<sub>i</sub> &le; n</code></li>
-</ul>
+### Examples
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>Hash Table</code>, <code>Graph</code>, <code>Hashing</code>, <code>Array</code></p>
-<p><strong>Companies:</strong> Amazon, jp morgan</p>
+- **Input:** `2 1` / `1 2` → **Output:** `2` *(Member `2` received from `1` and gave none)*
+- **Input:** `3 2` / `1 3` / `2 3` → **Output:** `3` *(Member `3` received from `1` and `2` and gave none)*
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+### Constraints
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(n + m)</code></li>
-  <li><strong>Auxiliary Space:</strong> <code>O(n)</code></li>
-</ul>
+- $1 \le n \le 10^4$
+- $0 \le m \le 10^5$
+- $1 \le a_i, b_i \le n$
+
+---
+
+## 💡 Intuition & Approach
+
+1. Model each gift exchange `giver -> receiver` as a directed edge in a graph of `n` nodes (`1..n`).
+2. Maintain two arrays of size `n + 1`: `given[i]` (out-degree) and `received[i]` (in-degree).
+3. Since no member gives more than one gift to the same person, the youngest member must have `received[i] == n - 1` (received from every other member) and `given[i] == 0` (gave no gifts).
+4. Scan `1..n` and return the matching member, or `-1` if none exists.
+
+---
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** `O(n + m)` — One pass over the `m` edges and one pass over `n` members.
+- **Auxiliary Space:** `O(n)` — Two integer arrays `given` and `received` of size `n + 1`.
+
+---
+
+## 💻 Java Solution
+
+```java
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+
+        int[] given = new int[n + 1];
+        int[] received = new int[n + 1];
+
+        for (int i = 0; i < m; i++) {
+            int giver = sc.nextInt();
+            int receiver = sc.nextInt();
+            given[giver]++;
+            received[receiver]++;
+        }
+
+        int youngest = -1;
+        for (int i = 1; i <= n; i++) {
+            if (received[i] == n - 1 && given[i] == 0) {
+                youngest = i;
+                break;
+            }
+        }
+
+        System.out.println(youngest);
+        sc.close();
+    }
+}
+```

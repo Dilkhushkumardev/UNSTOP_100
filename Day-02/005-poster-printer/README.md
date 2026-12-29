@@ -1,82 +1,99 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/301659?moduleId=406">5. Poster Printer</a></h2><h3>Easy</h3><hr><p>A printing press in <strong>DiceCity</strong> uses a special machine to print colors on blank sheets of paper. The machine operates on pairs of neighboring sheets and can print in one of two color combinations:</p>
+# 05. Poster Printer
 
-<ul>
-  <li><code>"BR"</code>: Sets two neighboring sheets to blue (B) and red (R).</li>
-  <li><code>"RB"</code>: Sets two neighboring sheets to red (R) and blue (B).</li>
-</ul>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 02 • Problem 02
 
-<p>Each operation overwrites the colors of the chosen adjacent pair, regardless of their current colors.</p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_02-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 02 Dashboard" /></a>
+  <a href="./005-poster-printer.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/301659?moduleId=406"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [Poster Printer](https://unstop.com/code/challenge-assessment/301659?moduleId=406) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `Frequency`, `Counting`, `Strings` |
+| **Companies** | — |
+| **Complexity** | Time: `O(N)` • Space: `O(1)` |
+| **Solution File** | [`005-poster-printer.java`](./005-poster-printer.java) |
 
-<p>The first line of the input contains a single integer <code>T</code> denoting the number of test cases.</p>
-<p>The first line of each test case contains an integer <code>N</code> denoting the length of the sequence that is to be printed.</p>
-<p>The second line of each test case contains a string <code>s</code> denoting the sequence of colors that is to be printed on the sheets. It is guaranteed that the length of <code>s</code> is <code>N</code> and that <code>s</code> only consists of the characters <code>W</code>, <code>R</code>, and <code>B</code>.</p>
+---
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+## 🧩 Problem Summary
 
-<p>For each test case, output a single line containing <code>"YES"</code> if the target sequence can be printed, or <code>"NO"</code> if it cannot be.</p>
+A printing machine stamps adjacent pairs of initially white (`W`) sheets with `"BR"` or `"RB"`, overwriting any prior colors. Given a target sequence `s` of length `N` containing characters `W`, `R`, and `B`, determine if `s` can be printed.
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+### Input & Output Format
 
-<pre>
-<strong>Input:</strong>
-2
-3
-RBR
-1
-B
-<strong>Output:</strong>
-YES
-NO
-<strong>Explanation:</strong>
-Testcase 1: The sequence "RBR" can be achieved as follows:
-Print "RB" on sheets 1 and 2 &rarr; Result: RBW
-Print "BR" on sheets 2 and 3 &rarr; Result: RBR
+- **Input:** `T` test cases; each has length `N` followed by string `s`.
+- **Output:** `"YES"` or `"NO"` per test case.
 
-Testcase 2: It is impossible to achieve a single "B" starting from all white sheets using the machine as it requires at least one "R" for the machine to print "B".
-</pre>
+### Examples
 
-<pre>
-<strong>Input:</strong>
-2
-5
-BRBBW
-3
-BRB
-<strong>Output:</strong>
-YES
-YES
-<strong>Explanation:</strong>
-Testcase 1: Starting with all sheets as 'W', the sequence "BRBBW" can be achieved by printing the machine in the following steps:
-Print "BR" on sheets 1 and 2 &rarr; Result: BRWWW
-Print "RB" on sheets 3 and 4 &rarr; Result: BRRBW
-Print "RB" on sheets 2 and 3 &rarr; Result: BRBBW
+- **Input:** `2` / `3`, `RBR` / `1`, `B` → **Output:** `YES`, `NO` *(`"B"` alone cannot be stamped without an `"R"`)*
+- **Input:** `2` / `5`, `BRBBW` / `3`, `BRB` → **Output:** `YES`, `YES`
 
-Testcase 2: The sequence "BRB" can be achieved by printing the machine as follows:
-Print "BR" on sheets 1 and 2 &rarr; Result: BRW
-Print "RB" on sheets 2 and 3 &rarr; Result: BRB
-</pre>
+### Constraints
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+- $1 \le T \le 10^4$
+- $1 \le N \le 10^5$
 
-<ul>
-  <li><code>1 &le; T &le; 10<sup>4</sup></code></li>
-  <li><code>1 &le; N &le; 10<sup>5</sup></code></li>
-</ul>
+---
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>Frequency</code>, <code>Counting</code>, <code>Strings</code></p>
+## 💡 Intuition & Approach
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+1. Characters `'W'` act as fixed boundaries separating independent non-white segments (since the last stamp inside a segment always leaves an `'R'` and a `'B'` together).
+2. Any contiguous segment of `'R'` and `'B'` characters of length $\ge 2$ that contains **at least one `'R'` and at least one `'B'`** can always be constructed by repeatedly overwriting from the edges toward a final `"RB"` or `"BR"` anchor.
+3. Conversely, any non-empty segment consisting solely of `'R'`s or solely of `'B'`s is impossible (`hasR != hasB`).
+4. Scan `s` once (using a sentinel `'W'` at `i == s.length()`) to check `hasR == hasB` for every segment.
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(N)</code></li>
-  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
-</ul>
+---
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** `O(N)` per test case — Single linear pass over `s`.
+- **Auxiliary Space:** `O(1)` — Only boolean flags (`possible`, `hasR`, `hasB`) beyond input/output strings.
+
+---
+
+## 💻 Java Solution
+
+```java
+import java.io.*;
+
+class Main {
+    public static void main(String[] args) throws IOException {
+        try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
+            int t = Integer.parseInt(br.readLine().trim());
+            StringBuilder out = new StringBuilder();
+
+            while (t-- > 0) {
+                br.readLine(); // N (not needed)
+                String s = br.readLine().trim();
+
+                boolean possible = true;
+                boolean hasR = false, hasB = false;
+
+                for (int i = 0; i <= s.length(); i++) {
+                    char c = i < s.length() ? s.charAt(i) : 'W';
+
+                    if (c == 'R') {
+                        hasR = true;
+                    } else if (c == 'B') {
+                        hasB = true;
+                    } else {
+                        // a segment ends here; it must have both colors or be empty
+                        if (hasR != hasB) possible = false;
+                        hasR = false;
+                        hasB = false;
+                    }
+                }
+                out.append(possible ? "YES" : "NO").append('\n');
+            }
+            System.out.print(out);
+        }
+    }
+}
+```

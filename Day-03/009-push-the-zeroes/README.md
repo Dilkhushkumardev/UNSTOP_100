@@ -1,54 +1,104 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/250721?moduleId=407">9. Push the Zeroes</a></h2><h3>Easy</h3><hr><p>You are given an array, containing numbers and zeroes, you need to push all the zeroes to the end of the array. Notice that while pushing the zeroes the relative ordering between the non-zero elements should not change.</p>
+# 09. Push the Zeroes
 
-<p>Given an array, push the zeroes and print the array.</p>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 03 • Problem 02
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_03-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 03 Dashboard" /></a>
+  <a href="./009-push-the-zeroes.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/250721?moduleId=407"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>The first line of the input contains &lsquo;n&rsquo; the number of elements in the array.</p>
-<p>The following line contains n numbers, arr[i], the elements of the array.</p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [Push the Zeroes](https://unstop.com/code/challenge-assessment/250721?moduleId=407) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `Two Pointers`, `Array` |
+| **Companies** | Infosys |
+| **Complexity** | Time: `O(n)` • Space: `O(1)` *(in-place array)* |
+| **Solution File** | [`009-push-the-zeroes.java`](./009-push-the-zeroes.java) |
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+---
 
-<p>Print the array after pushing the zeroes.</p>
+## 🧩 Problem Summary
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+Given an integer array `arr` of length `n` containing numbers and zeroes, move all `0` values to the end of the array **while preserving the relative order** of every non-zero element, then print the modified array.
 
-<pre>
-<strong>Input:</strong>
-4
-0 0 0 1
-<strong>Output:</strong> 1 0 0 0
-<strong>Explanation:</strong> Keeping the order of non zero elements the same and appending the zeroes in the end the resultant array is 1 0 0 0
-</pre>
+### Input & Output Format
 
-<pre>
-<strong>Input:</strong>
-5
-1 0 2 0 3
-<strong>Output:</strong> 1 2 3 0 0
-<strong>Explanation:</strong> After appending the zeroes in the end the result array becomes 1 2 3 0 0
-</pre>
+- **Input:** First line contains integer `n`; second line contains `n` integers (`arr[i]`).
+- **Output:** Print the space-separated elements after pushing all zeroes to the end.
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+### Examples
 
-<ul>
-  <li><code>1 &le; n &le; 10<sup>5</sup></code></li>
-  <li><code>-100 &le; arr[i] &le; 100</code></li>
-</ul>
+- **Input:** `4` / `0 0 0 1` → **Output:** `1 0 0 0`
+- **Input:** `5` / `1 0 2 0 3` → **Output:** `1 2 3 0 0`
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>Two Pointers</code>, <code>Array</code></p>
-<p><strong>Companies:</strong> Infosys</p>
+### Constraints
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+- $1 \le n \le 10^5$
+- $-100 \le \text{arr}[i] \le 100$
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(n)</code></li>
-  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
-</ul>
+---
+
+## 💡 Intuition & Approach
+
+1. Maintain a write pointer `nonZeroIndex = 0` indicating the next slot for a non-zero value.
+2. Scan `i` from `0` to `n - 1`: whenever `arr[i] != 0`, write `arr[nonZeroIndex++] = arr[i]`. Because elements are visited left to right, the original relative order of non-zero entries is preserved.
+3. Fill the remaining tail positions `[nonZeroIndex .. n - 1]` with `0` and print the space-delimited array using `StringBuilder`.
+
+---
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** `O(n)` — One pass to compact non-zero values, one tail-zero fill pass, and one pass to format output.
+- **Auxiliary Space:** `O(1)` — In-place rearrangement inside `arr` without allocating a secondary elements array.
+
+---
+
+## 💻 Java Solution
+
+```java
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        try (Scanner sc = new Scanner(System.in)) {
+            if (!sc.hasNextInt()) return;
+            int n = sc.nextInt();
+
+            int[] arr = new int[n];
+            for (int i = 0; i < n; i++) {
+                arr[i] = sc.nextInt();
+            }
+
+            // Pointer to track the position for the next non-zero element
+            int nonZeroIndex = 0;
+
+            for (int i = 0; i < n; i++) {
+                if (arr[i] != 0) {
+                    arr[nonZeroIndex] = arr[i];
+                    nonZeroIndex++;
+                }
+            }
+
+            // Fill the remaining positions with zeroes
+            while (nonZeroIndex < n) {
+                arr[nonZeroIndex] = 0;
+                nonZeroIndex++;
+            }
+
+            // Print the resulting array
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < n; i++) {
+                sb.append(arr[i]);
+                if (i < n - 1) {
+                    sb.append(" ");
+                }
+            }
+            System.out.println(sb.toString());
+        }
+    }
+}
+```

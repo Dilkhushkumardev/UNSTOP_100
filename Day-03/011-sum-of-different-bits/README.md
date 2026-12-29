@@ -1,65 +1,104 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/250546?moduleId=407">11. Sum of Different Bits</a></h2><h3>Easy</h3><hr><p>You are given two binary strings <code>a</code> and <code>b</code>, where the length of string <code>a</code> is less than or equal to the length of string <code>b</code>. Your task is to find the total number of differing bits when string <code>a</code> is compared with every possible substring of <code>b</code> that is of the same length as <code>a</code>. A bit is considered different if the corresponding bits in the same positions of <code>a</code> and the substring of <code>b</code> are not equal.</p>
+# 11. Sum of Different Bits
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 03 • Problem 04
 
-<p>The first line of input consists of string a.</p>
-<p>The second line of input consists of string b.</p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_03-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 03 Dashboard" /></a>
+  <a href="./011-sum-of-different-bits.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/250546?moduleId=407"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [Sum of Different Bits](https://unstop.com/code/challenge-assessment/250546?moduleId=407) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `String`, `Prefix Sum`, `Sliding Window` |
+| **Companies** | Google |
+| **Complexity** | Time: `O(n + m)` • Space: `O(m)` |
+| **Solution File** | [`011-sum-of-different-bits.java`](./011-sum-of-different-bits.java) |
 
-<p>Print a single line of output consisting of the total sum after comparing the bits.</p>
+---
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+## 🧩 Problem Summary
 
-<pre>
-<strong>Input:</strong>
-01
-00111
-<strong>Output:</strong> 3
-<strong>Explanation:</strong>
-The substrings of b of length 2 (length of a) are: '00', '01', '11', '11'
+Given two binary strings `a` (length `n`) and `b` (length `m`, with $n \le m$), compute the total number of differing bits across all comparisons between `a` and every contiguous substring of `b` of length `n`.
 
-Comparing a = 01 with each substring:
-01 vs 00 has 1 differing bits.
-01 vs 01 has 0 differing bit.
-01 vs 11 has 1 differing bit.
-01 vs 11 has 1 differing bit.
-Total differing bits = 1 + 0 + 1 + 1 = 3
-</pre>
+### Input & Output Format
 
-<pre>
-<strong>Input:</strong>
-101
-11001
-<strong>Output:</strong> 4
-<strong>Explanation:</strong>
-The substrings of b of length 3 (length of a) are: 110, 100, and 001.
-Comparing a = 101 with each substring:
-101 vs 110 has 2 differing bits.
-101 vs 100 has 1 differing bit.
-101 vs 001 has 1 differing bit.
-Total differing bits = 2 + 1 + 1 = 4.
-</pre>
+- **Input:** First line contains binary string `a`; second line contains binary string `b`.
+- **Output:** Print a single integer representing the total sum of differing bits.
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+### Examples
 
-<ul>
-  <li><code>1 &le; a.length &le; b.length &le; 2 * 10<sup>5</sup></code></li>
-</ul>
+- **Input:** `01` / `00111` → **Output:** `3` *(Substrings `'00'`, `'01'`, `'11'`, `'11'` differ by `1 + 0 + 1 + 1 = 3` bits)*
+- **Input:** `101` / `11001` → **Output:** `4` *(Substrings `'110'`, `'100'`, `'001'` differ by `2 + 1 + 1 = 4` bits)*
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>String</code>, <code>Prefix Sum</code>, <code>Sliding Window</code>, <code>Strings</code></p>
-<p><strong>Companies:</strong> Google</p>
+### Constraints
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+- $1 \le a.\text{length} \le b.\text{length} \le 2 \times 10^5$
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(n + m)</code></li>
-  <li><strong>Auxiliary Space:</strong> <code>O(m)</code></li>
-</ul>
+---
+
+## 💡 Intuition & Approach
+
+1. Comparing `a` against every length-`n` window naively takes $O(n \cdot (m - n + 1))$, which times out when $n, m \approx 10^5$.
+2. Flip the summation order by character position `j` in `a`: across the `windowCount = m - n + 1` windows, `a[j]` aligns with every index in the contiguous slice `b[j .. j + windowCount - 1]`.
+3. Build a prefix sum array `prefixOnes[i]` counting `'1'` bits in `b[0 .. i - 1]`:
+   - In `O(1)` time per index `j`, compute `ones = prefixOnes[right + 1] - prefixOnes[left]` and `zeros = windowCount - ones`.
+   - If `a[j] == '0'`, all `ones` matching positions in that range differ; if `a[j] == '1'`, all `zeros` positions differ. Accumulate into a `long` total.
+
+---
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** `O(n + m)` — One `O(m)` pass to build `prefixOnes` followed by one `O(n)` pass over `a`.
+- **Auxiliary Space:** `O(m)` — Stores the `prefixOnes` array of size `m + 1`.
+
+---
+
+## 💻 Java Solution
+
+```java
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        try (Scanner sc = new Scanner(System.in)) {
+            if (!sc.hasNext()) return;
+            String a = sc.next();
+            String b = sc.next();
+
+            int n = a.length();
+            int m = b.length();
+
+            // Precompute prefix sums of '1's in b
+            int[] prefixOnes = new int[m + 1];
+            for (int i = 0; i < m; i++) {
+                prefixOnes[i + 1] = prefixOnes[i] + (b.charAt(i) == '1' ? 1 : 0);
+            }
+
+            long totalDifferences = 0;
+            int windowCount = m - n + 1;
+
+            for (int j = 0; j < n; j++) {
+                // Range of indices in b that align with a[j]
+                int left = j;
+                int right = j + windowCount - 1;
+
+                int ones = prefixOnes[right + 1] - prefixOnes[left];
+                int zeros = windowCount - ones;
+
+                if (a.charAt(j) == '0') {
+                    totalDifferences += ones;
+                } else {
+                    totalDifferences += zeros;
+                }
+            }
+
+            System.out.println(totalDifferences);
+        }
+    }
+}
+```

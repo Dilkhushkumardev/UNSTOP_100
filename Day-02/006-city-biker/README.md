@@ -1,87 +1,83 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/250431?moduleId=406">6. City Biker</a></h2><h3>Easy</h3><hr><p>Once upon a time, a city biker embarked on an exciting road trip. This journey was laid out across a sequence of <code>n+1</code> points, each with varying altitudes. The biker's adventure commenced at point 0, where the altitude was a humble 0 meters above sea level.</p>
+# 06. City Biker
 
-<p>During his expedition, he encountered different terrains. For every segment between points <code>i</code> and <code>i+1</code>, where <code>0 &le; i &lt; n</code>, the biker faced varying challenges in altitude. Each segment was represented by an integer array called <code>gain</code> of length <code>n</code>, where <code>gain[i]</code> denoted the net gain in altitude between points <code>i</code> and <code>i+1</code>.</p>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 02 • Problem 03
 
-<p>The biker's goal was to find the highest altitude he reached during his journey. This altitude was determined by the net gain in altitude at each point along the way. It could be a thrilling peak or a serene valley, depending on the varying gains between consecutive points.</p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_02-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 02 Dashboard" /></a>
+  <a href="./006-city-biker.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/250431?moduleId=406"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [City Biker](https://unstop.com/code/challenge-assessment/250431?moduleId=406) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `Prefix Sum`, `Array`, `Math` |
+| **Companies** | Apple, Goldman Sachs, Xome, Arcesium |
+| **Complexity** | Time: `O(n)` • Space: `O(1)` |
+| **Solution File** | [`006-city-biker.java`](./006-city-biker.java) |
 
-<ul>
-  <li>The first line of the input contains an integer <code>n</code> - the number of elements.</li>
-  <li>The next line contains <code>n</code> space-separated integers.</li>
-</ul>
+---
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+## 🧩 Problem Summary
 
-<p>City Biker needs to return the <strong>highest altitude</strong> of a point.</p>
+A biker starts a trip at point `0` with altitude `0`. Given an integer array `gain` of length `n` where `gain[i]` is the net altitude change between points `i` and `i + 1`, find the **highest altitude** reached across all `n + 1` points.
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+### Input & Output Format
 
-<pre>
-<strong>Input:</strong>
-5
--5 5 1 5 -3
-<strong>Output:</strong> 6
-<strong>Explanation:</strong>
-The biker's altitude gains were as follows:
+- **Input:** First line has integer `n`; second line has `n` space-separated integers (`gain`).
+- **Output:** Print the highest altitude reached.
 
-From point 0 to 1: -5 (net loss, altitude at point 1: 0+(-5)=-5)
-From point 1 to 2: +5 (net gain, altitude at point 2: (-5)+5=0)
-From point 2 to 3: +1 (net gain, altitude at point 3: 0+1=1)
-From point 3 to 4: +5 (net gain, altitude at point 4: 1+5=6)
-From point 0 to 1: -3 (net loss, altitude at point 5: 6+(-3)=3)
+### Examples
 
-The biker's highest altitude was 6 meters, achieved at point 4.
-</pre>
+- **Input:** `5` / `-5 5 1 5 -3` → **Output:** `6` *(Altitudes: `[0, -5, 0, 1, 6, 3]`)*
+- **Input:** `4` / `0 0 0 0` → **Output:** `0`
+- **Input:** `4` / `1 -3 5 7` → **Output:** `10` *(Altitudes: `[0, 1, -2, 3, 10]`)*
 
-<pre>
-<strong>Input:</strong>
-4
-0 0 0 0 0
-<strong>Output:</strong> 0
-<strong>Explanation:</strong>
-In this case, the biker experienced no net gain or loss in altitude between any consecutive points. His altitude remained at 0 meters throughout the journey.
+### Constraints
 
-These test cases capture the diverse altitudes the biker encountered during his road trip, showcasing the highest point he reached along the way.
-</pre>
+- $1 \le n \le 100$
+- $-100 \le \text{gain}[i] \le 100$
 
-<pre>
-<strong>Input:</strong>
-4
-1 -3 5 7
-<strong>Output:</strong> 10
-<strong>Explanation:</strong>
-The biker's altitude gains were as follows:
+---
 
-From point 0 to 1: +1 (net gain, altitude at point 1: 0+1=1)
-From point 1 to 2: -3 (net loss, altitude at point 2: 1&minus;3=&minus;2)
-From point 2 to 3: +5 (net gain, altitude at point 3: (&minus;2)+5=3)
-From point 3 to 4: +7 (net gain, altitude at point 4: 3+7=10)
+## 💡 Intuition & Approach
 
-The biker's highest altitude was 10 meters, achieved at the end of his journey.
-</pre>
+1. Initialize both `altitude = 0` and `highest = 0` since the biker begins at `0` meters above sea level.
+2. Read each `gain[i]` on the fly, add it to the running `altitude`, and update `highest = Math.max(highest, altitude)`.
+3. Print `highest` after processing all `n` segments.
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+---
 
-<ul>
-  <li><code>n == gain.length</code></li>
-  <li><code>1 &le; n &le; 100</code></li>
-  <li><code>-100 &le; gain[i] &le; 100</code></li>
-</ul>
+## ⏱️ Complexity Analysis
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>Prefix Sum</code>, <code>Array</code>, <code>Math</code></p>
-<p><strong>Companies:</strong> Apple, Goldman Sachs, Xome, Arcesium</p>
+- **Time Complexity:** `O(n)` — Single pass reading and accumulating `n` gains.
+- **Auxiliary Space:** `O(1)` — Uses only constant scalar variables without allocating an array.
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+---
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(n)</code></li>
-  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
-</ul>
+## 💻 Java Solution
+
+```java
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int altitude = 0;
+        int highest = 0; // point 0 counts too
+
+        for (int i = 0; i < n; i++) {
+            altitude += sc.nextInt();
+            highest = Math.max(highest, altitude);
+        }
+
+        System.out.println(highest);
+        sc.close();
+    }
+}
+```

@@ -1,61 +1,101 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<h2><a href="https://unstop.com/code/challenge-assessment/250500?moduleId=407">10. Consistent Car Models</a></h2><h3>Easy</h3><hr><p>Imagine you have a list of allowed car components (e.g., engine, wheels) given as a string with each component as a character. You are also given a collection of car models given as an array of strings with components of the ith car denoted as characters of the ith string.</p>
+# 10. Consistent Car Models
 
-<p>A car model is consistent if all its components exist in the allowed list.</p>
+> **Unstop 100-Day Coding Sprint (`#100DaysOfCode`)** • Day 03 • Problem 03
 
-<p>Your task is to count how many car models in the collection meet this criterion, ensuring they are built from allowed components</p>
+<p>
+  <a href="../../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Day_03-Dashboard-38BDF8?style=flat-square&labelColor=0F172A" alt="Day 03 Dashboard" /></a>
+  <a href="./010-consistent-car-models.java"><img src="https://img.shields.io/badge/Java_21-Solution-22C55E?style=flat-square&labelColor=0F172A" alt="Java Solution" /></a>
+  <a href="https://unstop.com/code/challenge-assessment/250500?moduleId=407"><img src="https://img.shields.io/badge/Unstop-Problem_Page-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Problem" /></a>
+</p>
 
-<p>&nbsp;</p>
-<p><strong>Input Format:</strong></p>
+| Metric | Details |
+| :--- | :--- |
+| **Problem** | [Consistent Car Models](https://unstop.com/code/challenge-assessment/250500?moduleId=407) |
+| **Difficulty** | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) (`100 Points`) |
+| **Topics** | `Hash Table`, `Ordered Set`, `Bit Manipulation`, `String`, `Array` |
+| **Companies** | Cisco, Square, Accolite, Nagarro |
+| **Complexity** | Time: `O(c + n · L)` • Space: `O(1)` |
+| **Solution File** | [`010-consistent-car-models.java`](./010-consistent-car-models.java) |
 
-<p>In the first line, a string "components" denoting the allowed components is given to you.</p>
-<p>In the second line, an integer "n" denoting the number of car models is given to you.</p>
-<p>In the third line, the elements of the array "models" denoting the components of the n car models is given to you.</p>
+---
 
-<p>&nbsp;</p>
-<p><strong>Output Format:</strong></p>
+## 🧩 Problem Summary
 
-<p>Count of consistent cars is displayed to you.</p>
+You are given a string `components` containing distinct allowed component characters and a collection of `n` car model strings (`models`). A model is **consistent** if every character appearing in that model is present in `components`. Count how many models are consistent.
 
-<p>&nbsp;</p>
-<p><strong class="example">Examples:</strong></p>
+### Input & Output Format
 
-<pre>
-<strong>Input:</strong>
-emta
-6
-etmb e et eam mtb akm
-<strong>Output:</strong> 3
-<strong>Explanation:</strong> The car models that are consistent are: e, et, eam
-</pre>
+- **Input:** First line has string `components`; second line has integer `n`; third line has `n` space-separated strings (`models`).
+- **Output:** Print the total count of consistent car models.
 
-<pre>
-<strong>Input:</strong>
-tam
-5
-maaat mttt mmaaa maka mbta
-<strong>Output:</strong> 3
-<strong>Explanation:</strong> The car models that are consistent are: "maaat", "mttt", "mmaaa" because it contains only the components that are allowed.
-</pre>
+### Examples
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+- **Input:** `emta` / `6` / `etmb e et eam mtb akm` → **Output:** `3` *(Consistent: `e`, `et`, `eam`)*
+- **Input:** `tam` / `5` / `maaat mttt mmaaa maka mbta` → **Output:** `3` *(Consistent: `maaat`, `mttt`, `mmaaa`)*
 
-<ul>
-  <li><code>1 &le; n &le; 10<sup>4</sup></code></li>
-  <li><code>1 &le; components.length &le; 26</code></li>
-  <li><code>1 &le; models[i].length &le; 100</code></li>
-  <li>The characters in the components are distinct.</li>
-</ul>
+### Constraints
 
-<p>&nbsp;</p>
-<p><strong>Topics:</strong> <code>Hash Table</code>, <code>Ordered Set</code>, <code>Bit Manipulation</code>, <code>String</code>, <code>Array</code></p>
-<p><strong>Companies:</strong> Cisco, Square, Accolite, Nagarro</p>
+- $1 \le n \le 10^4$
+- $1 \le \text{components.length} \le 26$ (all characters distinct)
+- $1 \le \text{models}[i].\text{length} \le 100$
 
-<p>&nbsp;</p>
-<p><strong>Expected Complexities:</strong></p>
+---
 
-<ul>
-  <li><strong>Time Complexity:</strong> <code>O(c + n * L)</code> (where <code>c</code> is <code>components.length()</code> and <code>L</code> is the max length of <code>models[i]</code>)</li>
-  <li><strong>Auxiliary Space:</strong> <code>O(1)</code></li>
-</ul>
+## 💡 Intuition & Approach
+
+1. Build a fixed-size `boolean[256] allowed` lookup table and mark `allowed[ch] = true` for every character in `components` for `O(1)` membership queries without hashing overhead.
+2. For each of the `n` models, check characters left to right; break early as soon as any character has `!allowed[ch]`.
+3. Increment `consistentCount` whenever all characters pass the lookup check.
+
+---
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** `O(c + n · L)` — `O(c)` to mark `components` of length `c`, plus `O(n · L)` across `n` models of max length `L`.
+- **Auxiliary Space:** `O(1)` — Constant-size `boolean[256]` array regardless of input size.
+
+---
+
+## 💻 Java Solution
+
+```java
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        try (Scanner sc = new Scanner(System.in)) {
+            if (!sc.hasNext()) return;
+            String components = sc.next();
+
+            // Mark allowed components
+            boolean[] allowed = new boolean[256];
+            for (int i = 0; i < components.length(); i++) {
+                allowed[components.charAt(i)] = true;
+            }
+
+            int n = sc.nextInt();
+            int consistentCount = 0;
+
+            for (int i = 0; i < n; i++) {
+                String model = sc.next();
+                boolean isConsistent = true;
+
+                for (int j = 0; j < model.length(); j++) {
+                    if (!allowed[model.charAt(j)]) {
+                        isConsistent = false;
+                        break;
+                    }
+                }
+
+                if (isConsistent) {
+                    consistentCount++;
+                }
+            }
+
+            System.out.println(consistentCount);
+        }
+    }
+}
+```
