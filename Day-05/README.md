@@ -1,0 +1,52 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
+<div align="center">
+
+<a href="../README.md">
+  <img src="../assets/day-05.svg" alt="UNSTOP 100 - Day 05 Dashboard" width="100%" />
+</a>
+
+<br /><br />
+
+<p>
+  <a href="../Day-04/README.md"><img src="https://img.shields.io/badge/Prev-Day_04-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 04" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
+  <img src="https://img.shields.io/badge/Status-1_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="1 of 4 Solved" />
+</p>
+
+</div>
+
+> [!NOTE]
+> **Day 05 Focus:** Direct-addressed frequency counting, ad-hoc simulation, and string processing (`Array`, `AD HOC`, `Strings`).
+
+---
+
+## 🧩 Day 05 Problems
+
+| # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **16** | [**Repeating Box**](https://unstop.com/code/challenge-assessment/250490?moduleId=409) | `Hash Table` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n + U)` | `O(U)` | [`Java`](./016-repeating-box/016-repeating-box.java) | [`Notes`](./016-repeating-box/README.md) |
+| **17** | *Chocolate Store* | `Array` `AD HOC` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **18** | *Basic Encoding* | `Array` `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **19** | *Backspace String Compare* | `Strings` `AD HOC` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+
+---
+
+## 💡 Quick Intuition Previews
+
+<details open>
+<summary><strong>16. Repeating Box</strong> — Direct-addressed frequency array for the repeated label</summary>
+
+- Given `boxes = 2 * n` and one box label occurring `required = boxes / 2` (`n`) times, count frequencies directly in `int[10001]` because `0 <= label[i] <= 10^4`.
+- Scan `0..10000` and output the label with `freq[label] == required`.
+- Full breakdown: [`016-repeating-box/README.md`](./016-repeating-box/README.md) · [`016-repeating-box.java`](./016-repeating-box/016-repeating-box.java)
+
+</details>
+
+---
+
+<div align="center">
+
+[← Previous: Day 04](../Day-04/README.md) &nbsp;•&nbsp; [Root Dashboard](../README.md)
+
+</div>
