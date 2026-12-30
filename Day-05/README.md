@@ -11,7 +11,7 @@
   <a href="../Day-04/README.md"><img src="https://img.shields.io/badge/Prev-Day_04-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 04" /></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
-  <img src="https://img.shields.io/badge/Status-1_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="1 of 4 Solved" />
+  <img src="https://img.shields.io/badge/Status-2_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="2 of 4 Solved" />
 </p>
 
 </div>
@@ -26,7 +26,7 @@
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **16** | [**Repeating Box**](https://unstop.com/code/challenge-assessment/250490?moduleId=409) | `Hash Table` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n + U)` | `O(U)` | [`Java`](./016-repeating-box/016-repeating-box.java) | [`Notes`](./016-repeating-box/README.md) |
-| **17** | *Chocolate Store* | `Array` `AD HOC` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **17** | [**Chocolate Store**](https://unstop.com/code/challenge-assessment/307596?moduleId=409) | `String` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(Q · L)` | `O(Q · L)` | [`Java`](./017-chocolate-store/017-chocolate-store.java) | [`Notes`](./017-chocolate-store/README.md) |
 | **18** | *Basic Encoding* | `Array` `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
 | **19** | *Backspace String Compare* | `Strings` `AD HOC` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
 
@@ -34,12 +34,21 @@
 
 ## 💡 Quick Intuition Previews
 
-<details open>
+<details>
 <summary><strong>16. Repeating Box</strong> — Direct-addressed frequency array for the repeated label</summary>
 
 - Given `boxes = 2 * n` and one box label occurring `required = boxes / 2` (`n`) times, count frequencies directly in `int[10001]` because `0 <= label[i] <= 10^4`.
 - Scan `0..10000` and output the label with `freq[label] == required`.
 - Full breakdown: [`016-repeating-box/README.md`](./016-repeating-box/README.md) · [`016-repeating-box.java`](./016-repeating-box/016-repeating-box.java)
+
+</details>
+
+<details open>
+<summary><strong>17. Chocolate Store</strong> — Overflow-safe stock tracking via HashMap and buffered I/O</summary>
+
+- Track available inventory per chocolate name using `Map<String, Long> stock = new HashMap<>()` so cumulative restocks never overflow 32-bit `int`.
+- For purchase queries (type `2`), output `sold = Math.min(available, quantity)` buffered in a `StringBuilder` and deduct `sold` from stock.
+- Full breakdown: [`017-chocolate-store/README.md`](./017-chocolate-store/README.md) · [`017-chocolate-store.java`](./017-chocolate-store/017-chocolate-store.java)
 
 </details>
 
