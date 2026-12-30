@@ -10,8 +10,8 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-15_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 15 of 1311" />
-  <img src="https://img.shields.io/badge/Streak-Day_04-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 04" />
+  <img src="https://img.shields.io/badge/Solved-16_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 16 of 1311" />
+  <img src="https://img.shields.io/badge/Streak-Day_05-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 05" />
 </p>
 
 <p>
@@ -80,7 +80,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><strong>📅 Day 04 — Graph, Tree &amp; Mathematics</strong> &nbsp;·&nbsp; <code>4 / 4 Solved</code> &nbsp;·&nbsp; <code>100% Day Complete</code></summary>
 
 <br />
@@ -94,13 +94,24 @@
 
 </details>
 
+<details open>
+<summary><strong>📅 Day 05 — Array, AD HOC &amp; Strings</strong> &nbsp;·&nbsp; <code>1 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
+
+<br />
+
+| # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **16** | [**Repeating Box**](https://unstop.com/code/challenge-assessment/250490?moduleId=409) | `Hash Table` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n+U)` | `O(U)` | [`Java`](./Day-05/016-repeating-box/016-repeating-box.java) | [`Notes`](./Day-05/016-repeating-box/README.md) |
+
+</details>
+
 ---
 
 ## 🧭 Topic Coverage
 
 | # | Track / Topic | Solved | Status |
 | :---: | :--- | :---: | :---: |
-| `01` | **Arrays** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
+| `01` | **Arrays** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `02` | **Strings** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `04` | **Matrix & Hashing** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
@@ -123,6 +134,7 @@
   <a href="./Day-02"><img src="https://img.shields.io/badge/Browse-Day--02-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 02" /></a>
   <a href="./Day-03"><img src="https://img.shields.io/badge/Browse-Day--03-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 03" /></a>
   <a href="./Day-04"><img src="https://img.shields.io/badge/Browse-Day--04-22C55E?style=flat-square&labelColor=0F172A" alt="Browse Day 04" /></a>
+  <a href="./Day-05"><img src="https://img.shields.io/badge/Browse-Day--05-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse Day 05" /></a>
   <a href="./assets"><img src="https://img.shields.io/badge/Browse-assets-38BDF8?style=flat-square&labelColor=0F172A" alt="Browse assets" /></a>
   <a href="./README.md"><img src="https://img.shields.io/badge/Root-README.md-94A3B8?style=flat-square&labelColor=0F172A" alt="Root README" /></a>
 </p>
