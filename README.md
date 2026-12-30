@@ -10,7 +10,7 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-17_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 17 of 1311" />
+  <img src="https://img.shields.io/badge/Solved-18_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 18 of 1311" />
   <img src="https://img.shields.io/badge/Streak-Day_05-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 05" />
 </p>
 
@@ -95,7 +95,7 @@
 </details>
 
 <details open>
-<summary><strong>📅 Day 05 — Array, AD HOC &amp; Strings</strong> &nbsp;·&nbsp; <code>2 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
+<summary><strong>📅 Day 05 — Array, AD HOC &amp; Strings</strong> &nbsp;·&nbsp; <code>3 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
 
 <br />
 
@@ -103,6 +103,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **16** | [**Repeating Box**](https://unstop.com/code/challenge-assessment/250490?moduleId=409) | `Hash Table` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(n+U)` | `O(U)` | [`Java`](./Day-05/016-repeating-box/016-repeating-box.java) | [`Notes`](./Day-05/016-repeating-box/README.md) |
 | **17** | [**Chocolate Store**](https://unstop.com/code/challenge-assessment/307596?moduleId=409) | `String` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(Q·L)` | `O(Q·L)` | [`Java`](./Day-05/017-chocolate-store/017-chocolate-store.java) | [`Notes`](./Day-05/017-chocolate-store/README.md) |
+| **18** | [**Basic Encoding**](https://unstop.com/code/challenge-assessment/250902?moduleId=409) | `Hash Map` `Math` `Array` `AD HOC` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(Q+M)` | `O(M)` | [`Java`](./Day-05/018-basic-encoding/018-basic-encoding.java) | [`Notes`](./Day-05/018-basic-encoding/README.md) |
 
 </details>
 
@@ -115,7 +116,7 @@
 | `01` | **Arrays** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `02` | **Strings** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
-| `04` | **Matrix & Hashing** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `04` | **Matrix & Hashing** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `05` | **Two Pointers & Prefix Sum** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `06` | **Linked List, Stack & Queue** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `07` | **Trees, Heap & Tries** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
