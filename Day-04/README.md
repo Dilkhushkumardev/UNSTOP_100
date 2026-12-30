@@ -74,6 +74,6 @@
 
 <div align="center">
 
-[← Previous: Day 03](../Day-03/README.md) &nbsp;•&nbsp; [Root Dashboard](../README.md)
+[← Previous: Day 03](../Day-03/README.md) &nbsp;•&nbsp; [Root Dashboard](../README.md) &nbsp;•&nbsp; [Next: Day 05 →](../Day-05/README.md)
 
 </div>
