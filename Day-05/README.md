@@ -10,7 +10,7 @@
 <p>
   <a href="../Day-04/README.md"><img src="https://img.shields.io/badge/Prev-Day_04-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 04" /></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
-  <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
+  <a href="../Day-06/README.md"><img src="https://img.shields.io/badge/Next-Day_06-38BDF8?style=flat-square&labelColor=0F172A" alt="Next Day 06" /></a>
   <img src="https://img.shields.io/badge/Status-4_%2F_4_Solved-22C55E?style=flat-square&labelColor=0F172A" alt="4 of 4 Solved" />
 </p>
 
@@ -74,6 +74,6 @@
 
 <div align="center">
 
-[← Previous: Day 04](../Day-04/README.md) &nbsp;•&nbsp; [Root Dashboard](../README.md)
+[← Previous: Day 04](../Day-04/README.md) &nbsp;•&nbsp; [Root Dashboard](../README.md) &nbsp;•&nbsp; [Next: Day 06 →](../Day-06/README.md)
 
 </div>
