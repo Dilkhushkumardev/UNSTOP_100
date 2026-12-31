@@ -11,13 +11,13 @@
   <a href="../Day-05/README.md"><img src="https://img.shields.io/badge/Prev-Day_05-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 05" /></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
-  <img src="https://img.shields.io/badge/Status-1_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="1 of 4 Solved" />
+  <img src="https://img.shields.io/badge/Status-2_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="2 of 4 Solved" />
 </p>
 
 </div>
 
 > [!NOTE]
-> **Day 06 Focus:** Running prefix maximums, array transformations, sorting, and greedy interval/selection problems (`Array`, `Sorting`).
+> **Day 06 Focus:** Running prefix maximums, sorted two-pointer search, sorting, and greedy interval/selection problems (`Array`, `Sorting`).
 
 ---
 
@@ -26,7 +26,7 @@
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **20** | [**Convert it**](https://unstop.com/code/challenge-assessment/306079?moduleId=410) | `Prefix Sum` `Array` `Data structure and algorithm` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./020-convert-it/020-convert-it.java) | [`Notes`](./020-convert-it/README.md) |
-| **21** | *Mary and Flowers* | `Array` `Sorting` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **21** | [**Mary and Flowers**](https://unstop.com/code/challenge-assessment/250137?moduleId=410) | `Two Pointers` `Binary Search` `Sorting` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./021-mary-and-flowers/021-mary-and-flowers.java) | [`Notes`](./021-mary-and-flowers/README.md) |
 | **22** | *Non-overlapping Intervals* | `Array` `Sorting` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `—` | `—` | `Pending` | `—` |
 | **23** | *Beer Purchase* | `Array` `Sorting` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `—` | `—` | `Pending` | `—` |
 
@@ -34,12 +34,21 @@
 
 ## 💡 Quick Intuition Previews
 
-<details open>
+<details>
 <summary><strong>20. Convert it</strong> — Single-pass running prefix maximum transformation</summary>
 
 - Track `maxSoFar = Math.max(maxSoFar, arr[i])` while scanning left-to-right and update each entry via `arr[i] = arr[i] + maxSoFar`.
 - Outputs all transformed integers in a single `O(N)` pass without recomputing prefix maxima per index.
 - Full breakdown: [`020-convert-it/README.md`](./020-convert-it/README.md) · [`020-convert-it.java`](./020-convert-it/020-convert-it.java)
+
+</details>
+
+<details open>
+<summary><strong>21. Mary and Flowers</strong> — Two-pointer scan with duplicate tie-breaking</summary>
+
+- Start `left = 0` and `right = n - 1` on the sorted array and adjust the pointer with `sum < t` (`left++`) or `sum > t` (`right--`).
+- On `sum == t`, shift `right` leftward over equal duplicates (`while (right > left + 1 && a[right - 1] == a[right]) right--;`) to print the earliest pair `(left, right)`.
+- Full breakdown: [`021-mary-and-flowers/README.md`](./021-mary-and-flowers/README.md) · [`021-mary-and-flowers.java`](./021-mary-and-flowers/021-mary-and-flowers.java)
 
 </details>
 
