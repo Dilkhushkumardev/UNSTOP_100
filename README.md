@@ -10,7 +10,7 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-20_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 20 of 1311" />
+  <img src="https://img.shields.io/badge/Solved-21_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 21 of 1311" />
   <img src="https://img.shields.io/badge/Streak-Day_06-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 06" />
 </p>
 
@@ -109,13 +109,14 @@
 </details>
 
 <details open>
-<summary><strong>📅 Day 06 — Array &amp; Sorting</strong> &nbsp;·&nbsp; <code>1 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
+<summary><strong>📅 Day 06 — Array &amp; Sorting</strong> &nbsp;·&nbsp; <code>2 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
 
 <br />
 
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **20** | [**Convert it**](https://unstop.com/code/challenge-assessment/306079?moduleId=410) | `Prefix Sum` `Array` `Data structure and algorithm` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./Day-06/020-convert-it/020-convert-it.java) | [`Notes`](./Day-06/020-convert-it/README.md) |
+| **21** | [**Mary and Flowers**](https://unstop.com/code/challenge-assessment/250137?moduleId=410) | `Two Pointers` `Binary Search` `Sorting` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./Day-06/021-mary-and-flowers/021-mary-and-flowers.java) | [`Notes`](./Day-06/021-mary-and-flowers/README.md) |
 
 </details>
 
@@ -129,7 +130,7 @@
 | `02` | **Strings** | `5` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `03` | **Sorting & Searching** | `0` | ![Queued](https://img.shields.io/badge/Queued-334155?style=flat-square) |
 | `04` | **Matrix & Hashing** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
-| `05` | **Two Pointers & Prefix Sum** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `05` | **Two Pointers & Prefix Sum** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `06` | **Linked List, Stack & Queue** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `07` | **Trees, Heap & Tries** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `08` | **Recursion, Backtracking & DP** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
