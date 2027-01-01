@@ -33,8 +33,8 @@ Reena has a basket containing `2N` fruits. She wants to partition them into `N` 
 
 ### Examples
 
-- **Input:** `6` / `5 3 2 1 6 3` → **Output:** `9` *(Sorted `[1, 2, 3, 3, 5, 6]`: $\min(1,2) + \min(3,3) + \min(5,6) = 1 + 3 + 5 = 9$)*
-- **Input:** `8` / `5 7 6 2 9 1 1 4` → **Output:** `15` *(Sorted `[1, 1, 2, 4, 5, 6, 7, 9]`: $\min(1,1) + \min(2,4) + \min(5,6) + \min(7,9) = 1 + 2 + 5 + 7 = 15$)*
+- **Input:** `6` / `5 3 2 1 6 3` → **Output:** `9` *(Sorted `[1, 2, 3, 3, 5, 6]`: `min(1,2) + min(3,3) + min(5,6) = 1 + 3 + 5 = 9`)*
+- **Input:** `8` / `5 7 6 2 9 1 1 4` → **Output:** `15` *(Sorted `[1, 1, 2, 4, 5, 6, 7, 9]`: `min(1,1) + min(2,4) + min(5,6) + min(7,9) = 1 + 2 + 5 + 7 = 15`)*
 
 ### Constraints
 
