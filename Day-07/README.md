@@ -11,7 +11,7 @@
   <a href="../Day-06/README.md"><img src="https://img.shields.io/badge/Prev-Day_06-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 06" /></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
-  <img src="https://img.shields.io/badge/Status-1_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="1 of 4 Solved" />
+  <img src="https://img.shields.io/badge/Status-2_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="2 of 4 Solved" />
 </p>
 
 </div>
@@ -26,7 +26,7 @@
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **24** | [**Recent Submissions**](https://unstop.com/code/challenge-assessment/250231?moduleId=411) | `Array` `Binary Search` `Queue` `Hash Map` `Hashing` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./024-recent-submissions/024-recent-submissions.java) | [`Notes`](./024-recent-submissions/README.md) |
-| **25** | *Reena and Fruits* | `Array` `Sorting` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **25** | [**Reena and Fruits**](https://unstop.com/code/challenge-assessment/250233?moduleId=411) | `Greedy` `Sorting` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N log N)` | `O(N)` | [`Java`](./025-reena-and-fruits/025-reena-and-fruits.java) | [`Notes`](./025-reena-and-fruits/README.md) |
 | **26** | *Kth Character* | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
 | **27** | *At the center* | `Array` `Sorting` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `—` | `—` | `Pending` | `—` |
 
@@ -34,12 +34,21 @@
 
 ## 💡 Quick Intuition Previews
 
-<details open>
+<details>
 <summary><strong>24. Recent Submissions</strong> — Monotonic sliding window for active timestamps</summary>
 
 - Maintain window bounds `left .. right` over strictly increasing timestamps `arr[]`.
 - While `arr[right] - arr[left] >= 5000`, advance `left++` to expire older submissions, then track `Math.max(maxQueueSize, right - left + 1)`.
 - Full breakdown: [`024-recent-submissions/README.md`](./024-recent-submissions/README.md) · [`024-recent-submissions.java`](./024-recent-submissions/024-recent-submissions.java)
+
+</details>
+
+<details open>
+<summary><strong>25. Reena and Fruits</strong> — Greedy sorted adjacent pairing</summary>
+
+- Sort all `2N` fruit values ascending (`Arrays.sort(arr)`) so consecutive elements minimize loss under pairwise `min(a_i, b_i)`.
+- Accumulate every even-indexed value (`arr[0], arr[2], ...`) in a `long` total `maxSum`.
+- Full breakdown: [`025-reena-and-fruits/README.md`](./025-reena-and-fruits/README.md) · [`025-reena-and-fruits.java`](./025-reena-and-fruits/025-reena-and-fruits.java)
 
 </details>
 
