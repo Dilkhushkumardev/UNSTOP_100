@@ -11,7 +11,7 @@
   <a href="../Day-06/README.md"><img src="https://img.shields.io/badge/Prev-Day_06-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 06" /></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
-  <img src="https://img.shields.io/badge/Status-2_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="2 of 4 Solved" />
+  <img src="https://img.shields.io/badge/Status-3_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="3 of 4 Solved" />
 </p>
 
 </div>
@@ -27,7 +27,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **24** | [**Recent Submissions**](https://unstop.com/code/challenge-assessment/250231?moduleId=411) | `Array` `Binary Search` `Queue` `Hash Map` `Hashing` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./024-recent-submissions/024-recent-submissions.java) | [`Notes`](./024-recent-submissions/README.md) |
 | **25** | [**Reena and Fruits**](https://unstop.com/code/challenge-assessment/250233?moduleId=411) | `Greedy` `Sorting` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N log N)` | `O(N)` | [`Java`](./025-reena-and-fruits/025-reena-and-fruits.java) | [`Notes`](./025-reena-and-fruits/README.md) |
-| **26** | *Kth Character* | `Strings` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **26** | [**Kth Character**](https://unstop.com/code/challenge-assessment/250173?moduleId=411) | `Math` `Strings` `Two Pointers` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./026-kth-character/026-kth-character.java) | [`Notes`](./026-kth-character/README.md) |
 | **27** | *At the center* | `Array` `Sorting` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `—` | `—` | `Pending` | `—` |
 
 ---
@@ -43,12 +43,21 @@
 
 </details>
 
-<details open>
+<details>
 <summary><strong>25. Reena and Fruits</strong> — Greedy sorted adjacent pairing</summary>
 
 - Sort all `2N` fruit values ascending (`Arrays.sort(arr)`) so consecutive elements minimize loss under pairwise `min(a_i, b_i)`.
 - Accumulate every even-indexed value (`arr[0], arr[2], ...`) in a `long` total `maxSum`.
 - Full breakdown: [`025-reena-and-fruits/README.md`](./025-reena-and-fruits/README.md) · [`025-reena-and-fruits.java`](./025-reena-and-fruits/025-reena-and-fruits.java)
+
+</details>
+
+<details open>
+<summary><strong>26. Kth Character</strong> — Direct reverse-index lookup in <code>O(1)</code> after read</summary>
+
+- After reversing a string of length `n`, the `k`-th (`1`-based) character is simply the character at index `(n - k)` in `s`.
+- Avoid allocating a reversed copy and print `s.charAt(n - k)` directly.
+- Full breakdown: [`026-kth-character/README.md`](./026-kth-character/README.md) · [`026-kth-character.java`](./026-kth-character/026-kth-character.java)
 
 </details>
 
