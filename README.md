@@ -10,7 +10,7 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-29_%2F_1318-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 29 of 1318" />
+  <img src="https://img.shields.io/badge/Solved-30_%2F_1318-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 30 of 1318" />
   <img src="https://img.shields.io/badge/Streak-Day_08-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 08" />
 </p>
 
@@ -137,7 +137,7 @@
 </details>
 
 <details open>
-<summary><strong>📅 Day 08 — Bit Manipulation &amp; Array</strong> &nbsp;·&nbsp; <code>2 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
+<summary><strong>📅 Day 08 — Bit Manipulation &amp; Array</strong> &nbsp;·&nbsp; <code>3 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
 
 <br />
 
@@ -145,6 +145,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **28** | [**Count set bits**](https://unstop.com/code/challenge-assessment/250206?moduleId=412) | `Math` `Bit-Manipulation` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(log N)` | `O(1)` | [`Java`](./Day-08/028-count-set-bits/028-count-set-bits.java) | [`Notes`](./Day-08/028-count-set-bits/README.md) |
 | **29** | [**Find Class_id**](https://unstop.com/code/challenge-assessment/261859?moduleId=412) | `Binary Search` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./Day-08/029-find-class-id/029-find-class-id.java) | [`Notes`](./Day-08/029-find-class-id/README.md) |
+| **30** | [**Rahul and Tree**](https://unstop.com/code/challenge-assessment/250181?moduleId=412) | `Tree` `BST` `Sorting` `Recursion` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N log N)` | `O(N)` | [`Java`](./Day-08/030-rahul-and-tree/030-rahul-and-tree.java) | [`Notes`](./Day-08/030-rahul-and-tree/README.md) |
 
 </details>
 
@@ -160,7 +161,7 @@
 | `04` | **Matrix & Hashing** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `05` | **Two Pointers & Prefix Sum** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `06` | **Linked List, Stack & Queue** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
-| `07` | **Trees, Heap & Tries** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `07` | **Trees, Heap & Tries** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `08` | **Recursion, Backtracking & DP** | `1` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `09` | **Greedy, Graph & Bit Manipulation** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 
