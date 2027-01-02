@@ -10,7 +10,7 @@
 <p>
   <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Unstop-100_Day_Sprint-2563EB?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
   <img src="https://img.shields.io/badge/Language-Java_21-38BDF8?style=flat-square&labelColor=0F172A&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Solved-28_%2F_1311-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 28 of 1311" />
+  <img src="https://img.shields.io/badge/Solved-29_%2F_1318-22C55E?style=flat-square&labelColor=0F172A" alt="Solved 29 of 1318" />
   <img src="https://img.shields.io/badge/Streak-Day_08-818CF8?style=flat-square&labelColor=0F172A" alt="Current Day 08" />
 </p>
 
@@ -25,7 +25,7 @@
 </div>
 
 > [!NOTE]
-> Tracking every problem solved in Unstop's **100-Day Coding Sprint** (`100 Days • 1,311 Problems`) with verified **Java** implementations, exact problem statements, and time/space complexity notes.
+> Tracking every problem solved in Unstop's **100-Day Coding Sprint** (`100 Days • 1,318 Problems`) with verified **Java** implementations, exact problem statements, and time/space complexity notes.
 
 ---
 
@@ -137,13 +137,14 @@
 </details>
 
 <details open>
-<summary><strong>📅 Day 08 — Bit Manipulation &amp; Array</strong> &nbsp;·&nbsp; <code>1 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
+<summary><strong>📅 Day 08 — Bit Manipulation &amp; Array</strong> &nbsp;·&nbsp; <code>2 / 4 Solved</code> &nbsp;·&nbsp; <code>In Progress</code></summary>
 
 <br />
 
 | # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | **28** | [**Count set bits**](https://unstop.com/code/challenge-assessment/250206?moduleId=412) | `Math` `Bit-Manipulation` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(log N)` | `O(1)` | [`Java`](./Day-08/028-count-set-bits/028-count-set-bits.java) | [`Notes`](./Day-08/028-count-set-bits/README.md) |
+| **29** | [**Find Class_id**](https://unstop.com/code/challenge-assessment/261859?moduleId=412) | `Binary Search` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(N)` | `O(N)` | [`Java`](./Day-08/029-find-class-id/029-find-class-id.java) | [`Notes`](./Day-08/029-find-class-id/README.md) |
 
 </details>
 
@@ -153,7 +154,7 @@
 
 | # | Track / Topic | Solved | Status |
 | :---: | :--- | :---: | :---: |
-| `01` | **Arrays** | `2` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
+| `01` | **Arrays** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `02` | **Strings** | `6` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `03` | **Sorting & Searching** | `3` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | `04` | **Matrix & Hashing** | `4` | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
