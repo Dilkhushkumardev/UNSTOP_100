@@ -1,0 +1,52 @@
+<!-- markdownlint-disable MD013 MD033 MD041 -->
+<div align="center">
+
+<a href="../README.md">
+  <img src="../assets/day-08.svg" alt="UNSTOP 100 - Day 08 Dashboard" width="100%" />
+</a>
+
+<br /><br />
+
+<p>
+  <a href="../Day-07/README.md"><img src="https://img.shields.io/badge/Prev-Day_07-64748B?style=flat-square&labelColor=0F172A" alt="Previous Day 07" /></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/Home-UNSTOP__100-2563EB?style=flat-square&labelColor=0F172A" alt="Home" /></a>
+  <a href="https://unstop.com/practice/100-days-of-code"><img src="https://img.shields.io/badge/Track-100_Day_Sprint-818CF8?style=flat-square&labelColor=0F172A" alt="Unstop Sprint" /></a>
+  <img src="https://img.shields.io/badge/Status-1_%2F_4_Solved-38BDF8?style=flat-square&labelColor=0F172A" alt="1 of 4 Solved" />
+</p>
+
+</div>
+
+> [!NOTE]
+> **Day 08 Focus:** Bit-position cycle counting, ID lookup, tree traversal, and golden-value optimization (`Bit-Manipulation`, `Array`).
+
+---
+
+## 🧩 Day 08 Problems
+
+| # | Problem | Topics | Difficulty | Time | Space | Solution | Notes |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **28** | [**Count set bits**](https://unstop.com/code/challenge-assessment/250206?moduleId=412) | `Math` `Bit-Manipulation` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `O(log N)` | `O(1)` | [`Java`](./028-count-set-bits/028-count-set-bits.java) | [`Notes`](./028-count-set-bits/README.md) |
+| **29** | *Find Class_id* | `Bit-Manipulation` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **30** | *Rahul and Tree* | `Bit-Manipulation` `Array` | ![Easy](https://img.shields.io/badge/Easy-16A34A?style=flat-square) | `—` | `—` | `Pending` | `—` |
+| **31** | *Golden Value* | `Bit-Manipulation` `Array` | ![Medium](https://img.shields.io/badge/Medium-D97706?style=flat-square) | `—` | `—` | `Pending` | `—` |
+
+---
+
+## 💡 Quick Intuition Previews
+
+<details open>
+<summary><strong>28. Count set bits</strong> — Bit-position cycle counting in <code>O(log N)</code></summary>
+
+- Count total set bits from `0` to `n` one bit position `factor = 2^i` at a time using repeating cycles of size `cycleLength = 2 * factor`.
+- Add `fullCycles * factor` plus any remainder above `factor` (`Math.max(0, remainder - factor)`), doubling `factor` while `factor <= n`.
+- Full breakdown: [`028-count-set-bits/README.md`](./028-count-set-bits/README.md) · [`028-count-set-bits.java`](./028-count-set-bits/028-count-set-bits.java)
+
+</details>
+
+---
+
+<div align="center">
+
+[← Previous: Day 07](../Day-07/README.md) &nbsp;•&nbsp; [Root Dashboard](../README.md)
+
+</div>
